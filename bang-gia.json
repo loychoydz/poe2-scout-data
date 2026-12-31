@@ -45890,6 +45890,4256 @@
    },
    "tu_ban": 8,
    "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Sword +4 Melee Skills, 600+ pDPS",
+   "lop": [
+    "Two Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 39.0,
+   "gia_den": 42.0,
+   "don_vi": "div",
+   "dang_treo": 1804,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twosword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 600
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 600,
+   "tran_div": 29.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Sword +5 Melee Skills, 750+ pDPS",
+   "lop": [
+    "Two Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 5
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 220.0,
+   "gia_den": 250.0,
+   "don_vi": "div",
+   "dang_treo": 607,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twosword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 750
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 750,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +3 Projectile Skills, 450+ pDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 40.0,
+   "gia_den": 50.0,
+   "don_vi": "div",
+   "dang_treo": 482,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 30.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +4 Projectile Skills, 550+ pDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 245.0,
+   "gia_den": 300.0,
+   "don_vi": "div",
+   "dang_treo": 181,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 550
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 550,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +2 Attack Skills, 550+ pDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 2,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 30.0,
+   "gia_den": 35.0,
+   "don_vi": "div",
+   "dang_treo": 530,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 550
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 550,
+   "tran_div": 22.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Mace +4 Melee Skills, 700+ pDPS",
+   "lop": [
+    "Two Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 20.0,
+   "gia_den": 38.0,
+   "don_vi": "div",
+   "dang_treo": 220,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twomace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 700
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 700,
+   "tran_div": 15.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace +4 Melee Skills",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 5.0,
+   "don_vi": "div",
+   "dang_treo": 3533,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 3.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace +3 Melee Skills, 20%+ Attack Speed",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 10.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 1569,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace 100%+ Elemental Damage, +4 Melee Skills, 20%+ Attack Speed",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_387439868",
+     "min": 100,
+     "mau": "#% increased Elemental Damage with Attacks"
+    },
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 65.0,
+   "gia_den": 90.0,
+   "don_vi": "div",
+   "dang_treo": 72,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_387439868",
+        "value": {
+         "min": 100
+        }
+       },
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 48.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace 80%+ Elemental Damage, +4 Melee Skills",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_387439868",
+     "min": 80,
+     "mau": "#% increased Elemental Damage with Attacks"
+    },
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 24.0,
+   "gia_den": 29.0,
+   "don_vi": "div",
+   "dang_treo": 729,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_387439868",
+        "value": {
+         "min": 80
+        }
+       },
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 18.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +4 Melee Skills, 500+ eDPS",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 55.0,
+   "gia_den": 70.0,
+   "don_vi": "div",
+   "dang_treo": 401,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tran_div": 41.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +5 Melee Skills, 500+ eDPS, 40%+ Crit Chance",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 5
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 40,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 333.0,
+   "gia_den": 408.0,
+   "don_vi": "div",
+   "dang_treo": 140,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 40
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +5 Melee Skills, 625+ pDPS",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 5
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 40.0,
+   "gia_den": 75.0,
+   "don_vi": "div",
+   "dang_treo": 174,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 625
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 625,
+   "tran_div": 30.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Spear +3 Projectile Skills, 400+ eDPS",
+   "lop": [
+    "Spears"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 25.0,
+   "gia_den": 75.0,
+   "don_vi": "div",
+   "dang_treo": 38,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.spear"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 400
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 400,
+   "tran_div": 18.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Dagger +3 Melee Skills, 300+ pDPS",
+   "lop": [
+    "Daggers"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 6.0,
+   "don_vi": "div",
+   "dang_treo": 1712,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.dagger"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 300
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 300,
+   "tran_div": 3.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Dagger +4 Melee Skills, 450+ pDPS",
+   "lop": [
+    "Daggers"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 90.0,
+   "gia_den": 115.0,
+   "don_vi": "div",
+   "dang_treo": 305,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.dagger"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 67.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Crossbow +4 Projectile Skills, 500+ eDPS",
+   "lop": [
+    "Crossbows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 12.0,
+   "gia_den": 20.0,
+   "don_vi": "div",
+   "dang_treo": 160,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.crossbow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tran_div": 9.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Crossbow +4 Projectile Skills, 500+ pDPS",
+   "lop": [
+    "Crossbows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 5.0,
+   "don_vi": "div",
+   "dang_treo": 484,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.crossbow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 500,
+   "tran_div": 1.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Talisman +4 Melee Skills, 500+ pDPS",
+   "lop": [
+    "Talismans"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 4.0,
+   "gia_den": 5.0,
+   "don_vi": "div",
+   "dang_treo": 193,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.talisman"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 500,
+   "tran_div": 3.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Sword +3 Melee Skills, 350+ pDPS",
+   "lop": [
+    "One Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 3.0,
+   "don_vi": "div",
+   "dang_treo": 393,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onesword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 350
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 350,
+   "tran_div": 1.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 75%+ Amount Recovered",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 2.0,
+   "don_vi": "div",
+   "dang_treo": 455,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 1.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 75%+ Amount Recovered",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 9.0,
+   "gia_den": 15.0,
+   "don_vi": "chaos",
+   "dang_treo": 430,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm hồi 340+ Life, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2365392475",
+     "min": 340,
+     "mau": "Recover # Life when Used"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 12.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 67,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2365392475",
+        "value": {
+         "min": 340
+        }
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm hồi 340+ Life, 60%+ Charges gained",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2365392475",
+     "min": 340,
+     "mau": "Recover # Life when Used"
+    },
+    {
+     "stat": "stat_3196823591",
+     "min": 60,
+     "mau": "#% increased Charges gained"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 7.0,
+   "don_vi": "chaos",
+   "dang_treo": 71,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2365392475",
+        "value": {
+         "min": 340
+        }
+       },
+       {
+        "id": "explicit.stat_3196823591",
+        "value": {
+         "min": 60
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 2%+ Area of Effect",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3391917254",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Area of Effect"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 9.0,
+   "don_vi": "chaos",
+   "dang_treo": 2526,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3391917254",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 2%+ Area of Effect, 2%+ Cast Speed",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3391917254",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Area of Effect"
+    },
+    {
+     "stat": "stat_1022759479",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Cast Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 202,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3391917254",
+        "value": {
+         "min": 2
+        }
+       },
+       {
+        "id": "explicit.stat_1022759479",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 8%+ minion Crit Chance",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 1840,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 9%+ minion Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_593241812",
+     "min": 9,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 8.0,
+   "don_vi": "chaos",
+   "dang_treo": 2853,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_593241812",
+        "value": {
+         "min": 9
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 2%+ minion Attack/Cast Speed, 2%+ minion Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3106718406",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Attack and Cast Speed"
+    },
+    {
+     "stat": "stat_2954360902",
+     "min": 2,
+     "mau": "Small Passive Skills in Radius also grant Minions deal #% increased Damage"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 3.0,
+   "gia_den": 3.0,
+   "don_vi": "div",
+   "dang_treo": 179,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3106718406",
+        "value": {
+         "min": 2
+        }
+       },
+       {
+        "id": "explicit.stat_2954360902",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tran_div": 2.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 4%+ ES Recharge nhanh",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3394832998",
+     "min": 4,
+     "mau": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 6.0,
+   "don_vi": "chaos",
+   "dang_treo": 4358,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3394832998",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 3%+ max ES",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3665922113",
+     "min": 3,
+     "mau": "Small Passive Skills in Radius also grant #% increased maximum Energy Shield"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 8.0,
+   "gia_den": 10.0,
+   "don_vi": "chaos",
+   "dang_treo": 3945,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3665922113",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 20%+ Effect of Small Passive, 2%+ Spell Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1060572482",
+     "min": 20,
+     "mau": "#% increased Effect of Small Passive Skills in Radius"
+    },
+    {
+     "stat": "stat_1137305356",
+     "min": 2,
+     "mau": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 111,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1060572482",
+        "value": {
+         "min": 20
+        }
+       },
+       {
+        "id": "explicit.stat_1137305356",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 1%+ Mana khi giết, 2%+ Spell Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_525523040",
+     "min": 1,
+     "mau": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+    },
+    {
+     "stat": "stat_1137305356",
+     "min": 2,
+     "mau": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 307,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_525523040",
+        "value": {
+         "min": 1
+        }
+       },
+       {
+        "id": "explicit.stat_1137305356",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 5%+ Ailment Magnitude, Radius Large",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1321104829",
+     "min": 5,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Magnitude of Ailments you inflict"
+    },
+    {
+     "stat": "stat_3891355829|2",
+     "min": 0,
+     "mau": "Upgrades Radius to Large"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 2.0,
+   "don_vi": "div",
+   "dang_treo": 59,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1321104829",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_3891355829|2",
+        "value": {}
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 500+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 5590,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": []
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 500,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 500+ eDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [],
+   "mod_mot_trong": [],
+   "gia_tu": 0.07,
+   "gia_den": 0.17,
+   "don_vi": "chaos",
+   "dang_treo": 1558,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": []
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills, 15%+ Attack Speed, 300+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 15,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 10.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 91,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 15
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 300
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 300,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Sword +3 Melee Skills, 600+ pDPS",
+   "lop": [
+    "Two Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 25.0,
+   "gia_den": 30.0,
+   "don_vi": "div",
+   "dang_treo": 2268,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twosword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 600
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 600,
+   "tran_div": 18.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Sword +4 Melee Skills, 750+ pDPS",
+   "lop": [
+    "Two Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 125.0,
+   "gia_den": 148.0,
+   "don_vi": "div",
+   "dang_treo": 902,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twosword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 750
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 750,
+   "tran_div": 93.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Sword +3 Attack Skills, 750+ pDPS",
+   "lop": [
+    "Two Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 3,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 36.0,
+   "gia_den": 40.0,
+   "don_vi": "div",
+   "dang_treo": 1248,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twosword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 750
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 750,
+   "tran_div": 27.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +3 Projectile Skills, 550+ pDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 125.0,
+   "gia_den": 160.0,
+   "don_vi": "div",
+   "dang_treo": 267,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 550
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 550,
+   "tran_div": 93.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +4 Melee Skills, 500+ eDPS, 40%+ Crit Chance",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 40,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 265.0,
+   "gia_den": 350.0,
+   "don_vi": "div",
+   "dang_treo": 167,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 40
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +3 Attack Skills, 500+ eDPS, 40%+ Crit Chance",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 3,
+     "mau": "# to Level of all Attack Skills"
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 40,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 70.0,
+   "gia_den": 100.0,
+   "don_vi": "div",
+   "dang_treo": 209,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 3
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 40
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 500,
+   "tran_div": 52.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Quarterstaff +4 Melee Skills, 625+ pDPS",
+   "lop": [
+    "Quarterstaves"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 20.0,
+   "gia_den": 26.0,
+   "don_vi": "div",
+   "dang_treo": 311,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.warstaff"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 625
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 625,
+   "tran_div": 15.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Dagger +2 Attack Skills, 450+ pDPS",
+   "lop": [
+    "Daggers"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 2,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 12.0,
+   "gia_den": 15.0,
+   "don_vi": "div",
+   "dang_treo": 1328,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.dagger"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 9.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Dagger +3 Melee Skills, 450+ pDPS",
+   "lop": [
+    "Daggers"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 55.0,
+   "gia_den": 66.0,
+   "don_vi": "div",
+   "dang_treo": 486,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.dagger"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 41.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace +4 Melee Skills, 450+ pDPS",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 45.0,
+   "gia_den": 70.0,
+   "don_vi": "div",
+   "dang_treo": 71,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 33.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Mace 80%+ Elemental Damage, +3 Melee Skills",
+   "lop": [
+    "One Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_387439868",
+     "min": 80,
+     "mau": "#% increased Elemental Damage with Attacks"
+    },
+    {
+     "stat": "stat_9187492",
+     "min": 3
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 8.0,
+   "gia_den": 10.0,
+   "don_vi": "chaos",
+   "dang_treo": 1867,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_387439868",
+        "value": {
+         "min": 80
+        }
+       },
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onemace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Mace +5 Melee Skills, 900+ pDPS",
+   "lop": [
+    "Two Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 5
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 347.0,
+   "gia_den": 432.0,
+   "don_vi": "div",
+   "dang_treo": 55,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twomace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 900
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 900,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Two Hand Mace +3 Attack Skills, 900+ pDPS",
+   "lop": [
+    "Two Hand Maces"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 3,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 89.0,
+   "gia_den": 111.0,
+   "don_vi": "div",
+   "dang_treo": 70,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.twomace"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 900
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 900,
+   "tran_div": 66.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Crossbow +3 Attack Skills, 625+ pDPS",
+   "lop": [
+    "Crossbows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 3,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.9,
+   "gia_den": 3.0,
+   "don_vi": "div",
+   "dang_treo": 554,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 3
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.crossbow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 625
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 625,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "One Hand Sword +4 Melee Skills, 450+ pDPS",
+   "lop": [
+    "One Hand Swords"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 99.0,
+   "gia_den": 120.0,
+   "don_vi": "div",
+   "dang_treo": 50,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.onesword"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 450
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 450,
+   "tran_div": 74.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Talisman +4 Melee Skills, 625+ pDPS",
+   "lop": [
+    "Talismans"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_9187492",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 25.0,
+   "gia_den": 39.0,
+   "don_vi": "div",
+   "dang_treo": 74,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_9187492",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.talisman"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 625
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 625,
+   "tran_div": 18.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 6%+ minion Crit Chance, 6%+ minion Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 6,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    },
+    {
+     "stat": "stat_593241812",
+     "min": 6,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 64.0,
+   "gia_den": 65.0,
+   "don_vi": "div",
+   "dang_treo": 640,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 6
+        }
+       },
+       {
+        "id": "explicit.stat_593241812",
+        "value": {
+         "min": 6
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tran_div": 48.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 8%+ minion Crit Chance, 2%+ minion Attack/Cast Speed",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    },
+    {
+     "stat": "stat_3106718406",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Attack and Cast Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 20.0,
+   "gia_den": 24.0,
+   "don_vi": "div",
+   "dang_treo": 181,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 8
+        }
+       },
+       {
+        "id": "explicit.stat_3106718406",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tran_div": 15.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 9%+ minion Crit Damage, 2%+ minion Attack/Cast Speed",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_593241812",
+     "min": 9,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    },
+    {
+     "stat": "stat_3106718406",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Attack and Cast Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 14.0,
+   "gia_den": 19.0,
+   "don_vi": "div",
+   "dang_treo": 236,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_593241812",
+        "value": {
+         "min": 9
+        }
+       },
+       {
+        "id": "explicit.stat_3106718406",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tran_div": 10.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 8%+ minion Crit Chance, 2%+ minion Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    },
+    {
+     "stat": "stat_2954360902",
+     "min": 2,
+     "mau": "Small Passive Skills in Radius also grant Minions deal #% increased Damage"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 7.0,
+   "gia_den": 10.0,
+   "don_vi": "div",
+   "dang_treo": 175,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 8
+        }
+       },
+       {
+        "id": "explicit.stat_2954360902",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tran_div": 5.2,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 6%+ minion Crit Chance, 8%+ minion Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 6,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    },
+    {
+     "stat": "stat_593241812",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 180.0,
+   "gia_den": 430.0,
+   "don_vi": "div",
+   "dang_treo": 32,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 6
+        }
+       },
+       {
+        "id": "explicit.stat_593241812",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tran_div": 135.0,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 700+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [],
+   "mod_mot_trong": [],
+   "gia_tu": 10.0,
+   "gia_den": 12.0,
+   "don_vi": "div",
+   "dang_treo": 378,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": []
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 700
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 700,
+   "tran_div": 7.5,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +4 Trap Skills, 500+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 4,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 6.0,
+   "don_vi": "div",
+   "dang_treo": 383,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 500
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 500,
+   "tran_div": 3.8,
+   "tu_ban": 9,
+   "ngay": "2026-12-31"
   }
  ],
  "unique": [
@@ -46870,5 +51120,5 @@
   "chaos_moi_div": 14.4,
   "ex_moi_chaos": 29.0
  },
- "ban": 8
+ "ban": 9
 }
