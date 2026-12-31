@@ -1,0 +1,26 @@
+name: Cap nhat gia hang ngay
+on:
+  schedule:
+    - cron: '17 22 * * *'   # 5:17 sáng giờ Việt Nam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [bang-gia.json, cap-nhat.py, .github/workflows/cap-nhat.yml]
+permissions:
+  contents: write
+concurrency: cap-nhat
+jobs:
+  cap-nhat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cap-nhat.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gia-ngay.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Gia ngay $(date -u +%F)"
+          git pull --rebase
+          git push
