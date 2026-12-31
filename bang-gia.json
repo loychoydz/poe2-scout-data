@@ -12853,6 +12853,81 @@
    "tu_ban": 4
   },
   {
+   "ten": "Belt 160+ Life, 110+ kháng, 20%+ Chaos Res",
+   "lop": [
+    "Belts"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2923486259",
+     "min": 20
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 59.0,
+   "gia_den": 60.0,
+   "don_vi": "div",
+   "dang_treo": 7,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2923486259",
+        "value": {
+         "min": 20
+        }
+       },
+       {
+        "id": "pseudo.pseudo_total_life",
+        "value": {
+         "min": 160
+        }
+       },
+       {
+        "id": "pseudo.pseudo_total_elemental_resistance",
+        "value": {
+         "min": 110
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "accessory.belt"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "life_min": 160,
+   "res_min": 110,
+   "tu_ban": 4
+  },
+  {
    "ten": "Belt 140+ Life, 0.5+ Flask Charge mỗi giây, 80+ kháng",
    "lop": [
     "Belts"
@@ -33442,6 +33517,79 @@
    "ngay": "2026-12-31"
   },
   {
+   "ten": "Bow +4 Projectile Skills, 20%+ Attack Speed",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 109.0,
+   "gia_den": 777.0,
+   "don_vi": "div",
+   "dang_treo": 6,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
    "ten": "Bow +4 Projectile Skills, 50%+ Crit Chance",
    "lop": [
     "Bows"
@@ -33582,6 +33730,305 @@
    },
    "pdps_min": 450,
    "tran_div": 60.0,
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow 20%+ Attack Speed, 50%+ Crit Chance",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 50,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 700.0,
+   "gia_den": 1800.0,
+   "don_vi": "div",
+   "dang_treo": 6,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 50
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +4 Projectile Skills, 20%+ Attack Speed, 40%+ Crit Chance",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 40,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 339.0,
+   "gia_den": 339.0,
+   "don_vi": "div",
+   "dang_treo": 3,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 40
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +2 Attack Skills, 400+ eDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3035140377",
+     "min": 2,
+     "mau": "# to Level of all Attack Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 100.0,
+   "gia_den": 249.0,
+   "don_vi": "div",
+   "dang_treo": 9,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3035140377",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 400
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 400,
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Bow +4 Projectile Skills, 400+ eDPS",
+   "lop": [
+    "Bows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 4
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 125.0,
+   "gia_den": 488.0,
+   "don_vi": "div",
+   "dang_treo": 10,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.bow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 400
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 400,
    "tu_ban": 7,
    "ngay": "2026-12-31"
   },
@@ -33801,6 +34248,79 @@
     }
    },
    "pdps_min": 500,
+   "tu_ban": 7,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Crossbow +5 Projectile Skills, 20%+ Attack Speed",
+   "lop": [
+    "Crossbows"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1202301673",
+     "min": 5
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 20,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 139.0,
+   "gia_den": 139.0,
+   "don_vi": "div",
+   "dang_treo": 3,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1202301673",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.crossbow"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
    "tu_ban": 7,
    "ngay": "2026-12-31"
   },
@@ -42209,6 +42729,3167 @@
    "base": "Time-Lost Sapphire",
    "tu_ban": 7,
    "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Sapphire: 20%+ Effect of Small Passive, 2%+ max ES",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1060572482",
+     "min": 20,
+     "mau": "#% increased Effect of Small Passive Skills in Radius"
+    },
+    {
+     "stat": "stat_3665922113",
+     "min": 2,
+     "mau": "Small Passive Skills in Radius also grant #% increased maximum Energy Shield"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.4,
+   "don_vi": "div",
+   "dang_treo": 211,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1060572482",
+        "value": {
+         "min": 20
+        }
+       },
+       {
+        "id": "explicit.stat_3665922113",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Sapphire"
+   },
+   "base": "Time-Lost Sapphire",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: Radius Large",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3891355829|2",
+     "min": 0,
+     "mau": "Upgrades Radius to Large"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 11.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 219,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3891355829|2",
+        "value": {}
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: Radius Medium",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3891355829|1",
+     "min": 0,
+     "mau": "Upgrades Radius to Medium"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 143,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3891355829|1",
+        "value": {}
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 20%+ Effect of Small Passive",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1060572482",
+     "min": 20,
+     "mau": "#% increased Effect of Small Passive Skills in Radius"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 2.0,
+   "don_vi": "div",
+   "dang_treo": 37,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1060572482",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 20%+ Effect of Notable Passive",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_4234573345",
+     "min": 20,
+     "mau": "#% increased Effect of Notable Passive Skills in Radius"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 5.0,
+   "don_vi": "div",
+   "dang_treo": 43,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_4234573345",
+        "value": {
+         "min": 20
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tran_div": 1.5,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 2%+ Attack Speed",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2822644689",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 149,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2822644689",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 8%+ Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2359002191",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 123,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2359002191",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 2%+ Attack Speed, 8%+ Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2822644689",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Attack Speed"
+    },
+    {
+     "stat": "stat_2359002191",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 6.0,
+   "gia_den": 100.0,
+   "don_vi": "div",
+   "dang_treo": 8,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2822644689",
+        "value": {
+         "min": 2
+        }
+       },
+       {
+        "id": "explicit.stat_2359002191",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 2%+ Cast Speed, 8%+ Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1022759479",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Cast Speed"
+    },
+    {
+     "stat": "stat_2359002191",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 99.0,
+   "don_vi": "div",
+   "dang_treo": 4,
+   "ghi_chu": "Quá hiếm nên giá do người bán tự đặt. Treo cao rồi hạ dần.",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1022759479",
+        "value": {
+         "min": 2
+        }
+       },
+       {
+        "id": "explicit.stat_2359002191",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 8%+ minion Crit Chance",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "div",
+   "dang_treo": 195,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 8
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 8%+ minion Crit Chance, 9%+ minion Crit Damage",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3628935286",
+     "min": 8,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    },
+    {
+     "stat": "stat_593241812",
+     "min": 9,
+     "mau": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 450.0,
+   "gia_den": 550.0,
+   "don_vi": "div",
+   "dang_treo": 24,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3628935286",
+        "value": {
+         "min": 8
+        }
+       },
+       {
+        "id": "explicit.stat_593241812",
+        "value": {
+         "min": 9
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 2%+ Block",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3821543413",
+     "min": 2,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Block chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 10.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 103,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3821543413",
+        "value": {
+         "min": 2
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Time-Lost Diamond: 1%+ Movement Speed",
+   "lop": [
+    "Jewels"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_844449513",
+     "min": 1,
+     "mau": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 2.0,
+   "don_vi": "div",
+   "dang_treo": 41,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_844449513",
+        "value": {
+         "min": 1
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    },
+    "type": "Time-Lost Diamond"
+   },
+   "base": "Time-Lost Diamond",
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.03,
+   "gia_den": 0.03,
+   "don_vi": "chaos",
+   "dang_treo": 10584,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +4 Trap Skills",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 4,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.01,
+   "gia_den": 0.01,
+   "don_vi": "chaos",
+   "dang_treo": 54429,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills, 15%+ Attack Speed",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    },
+    {
+     "stat": "stat_210067635",
+     "min": 15,
+     "mau": "#% increased Attack Speed"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.34,
+   "gia_den": 0.55,
+   "don_vi": "chaos",
+   "dang_treo": 504,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_210067635",
+        "value": {
+         "min": 15
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills, 40%+ Crit Chance",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    },
+    {
+     "stat": "stat_2375316951",
+     "min": 40,
+     "mau": "#% increased Critical Hit Chance"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.1,
+   "gia_den": 0.17,
+   "don_vi": "chaos",
+   "dang_treo": 546,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       },
+       {
+        "id": "explicit.stat_2375316951",
+        "value": {
+         "min": 40
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills, 200+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.07,
+   "gia_den": 0.17,
+   "don_vi": "chaos",
+   "dang_treo": 2311,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 200
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 200,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +5 Trap Skills, 200+ eDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_239953100",
+     "min": 5,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.1,
+   "gia_den": 0.17,
+   "don_vi": "chaos",
+   "dang_treo": 2755,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 5
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 200
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 200,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +1 Trap Limit",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1010044143",
+     "min": 1,
+     "mau": "# to Trap Limit"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.01,
+   "gia_den": 0.01,
+   "don_vi": "chaos",
+   "dang_treo": 25834,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1010044143",
+        "value": {
+         "min": 1
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap +1 Trap Limit, +4 Trap Skills",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1010044143",
+     "min": 1,
+     "mau": "# to Trap Limit"
+    },
+    {
+     "stat": "stat_239953100",
+     "min": 4,
+     "mau": "# to Level of all Trap Skills"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.03,
+   "gia_den": 0.04,
+   "don_vi": "chaos",
+   "dang_treo": 2718,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1010044143",
+        "value": {
+         "min": 1
+        }
+       },
+       {
+        "id": "explicit.stat_239953100",
+        "value": {
+         "min": 4
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 25%+ Trap Cooldown",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_3417757416",
+     "min": 25,
+     "mau": "#% increased Cooldown Recovery Rate for throwing Traps"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.01,
+   "gia_den": 0.01,
+   "don_vi": "chaos",
+   "dang_treo": 16500,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_3417757416",
+        "value": {
+         "min": 25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 300+ pDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [],
+   "mod_mot_trong": [],
+   "gia_tu": 0.02,
+   "gia_den": 0.04,
+   "don_vi": "chaos",
+   "dang_treo": 39643,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": []
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "pdps": {
+        "min": 300
+       }
+      }
+     }
+    }
+   },
+   "pdps_min": 300,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Trap 300+ eDPS",
+   "lop": [
+    "Traps"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [],
+   "mod_mot_trong": [],
+   "gia_tu": 0.04,
+   "gia_den": 0.04,
+   "don_vi": "chaos",
+   "dang_treo": 20723,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": []
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "weapon.trap"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     },
+     "equipment_filters": {
+      "filters": {
+       "edps": {
+        "min": 300
+       }
+      }
+     }
+    }
+   },
+   "edps_min": 300,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 0.25+ Charge mỗi giây, 75%+ Amount Recovered",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    },
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 7.0,
+   "don_vi": "div",
+   "dang_treo": 23,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       },
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 3.8,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 75%+ Amount Recovered, 65%+ max Charges",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 7.0,
+   "don_vi": "div",
+   "dang_treo": 28,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 3.8,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 28%+ hồi ngay",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2503377690",
+     "min": 28,
+     "mau": "#% of Recovery applied Instantly"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 3584,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2503377690",
+        "value": {
+         "min": 28
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 28%+ hồi ngay, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2503377690",
+     "min": 28,
+     "mau": "#% of Recovery applied Instantly"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 3.0,
+   "gia_den": 3.0,
+   "don_vi": "chaos",
+   "dang_treo": 226,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2503377690",
+        "value": {
+         "min": 28
+        }
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 28%+ hồi ngay, 65%+ max Charges",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2503377690",
+     "min": 28,
+     "mau": "#% of Recovery applied Instantly"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 6.0,
+   "don_vi": "chaos",
+   "dang_treo": 147,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2503377690",
+        "value": {
+         "min": 28
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask Instant Recovery, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1526933524",
+     "min": 0,
+     "mau": "Instant Recovery"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.66,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 219,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1526933524",
+        "value": {}
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask Instant Recovery, 65%+ max Charges",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1526933524",
+     "min": 0,
+     "mau": "Instant Recovery"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 4.0,
+   "gia_den": 4.0,
+   "don_vi": "chaos",
+   "dang_treo": 63,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1526933524",
+        "value": {}
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 95%+ Life Recovered",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1261982764",
+     "min": 95,
+     "mau": "#% increased Life Recovered"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 3.0,
+   "gia_den": 3.0,
+   "don_vi": "chaos",
+   "dang_treo": 1628,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1261982764",
+        "value": {
+         "min": 95
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 95%+ Life Recovered, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1261982764",
+     "min": 95,
+     "mau": "#% increased Life Recovered"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 4.0,
+   "gia_den": 5.0,
+   "don_vi": "chaos",
+   "dang_treo": 104,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1261982764",
+        "value": {
+         "min": 95
+        }
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Life Flask 95%+ Life Recovered, 65%+ max Charges",
+   "lop": [
+    "Life Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1261982764",
+     "min": 95,
+     "mau": "#% increased Life Recovered"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 4.0,
+   "gia_den": 4.0,
+   "don_vi": "chaos",
+   "dang_treo": 137,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1261982764",
+        "value": {
+         "min": 95
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.life"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 0.25+ Charge mỗi giây, 75%+ Amount Recovered",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    },
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 8.0,
+   "gia_den": 10.0,
+   "don_vi": "div",
+   "dang_treo": 19,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       },
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 6.0,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 75%+ Amount Recovered, 65%+ max Charges",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_700317374",
+     "min": 75,
+     "mau": "#% increased Amount Recovered"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 6.0,
+   "gia_den": 10.0,
+   "don_vi": "div",
+   "dang_treo": 38,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_700317374",
+        "value": {
+         "min": 75
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 4.5,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 28%+ hồi ngay, 65%+ max Charges",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2503377690",
+     "min": 28,
+     "mau": "#% of Recovery applied Instantly"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 113,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2503377690",
+        "value": {
+         "min": 28
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask Instant Recovery, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1526933524",
+     "min": 0,
+     "mau": "Instant Recovery"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 1.0,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 128,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1526933524",
+        "value": {}
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask Instant Recovery, 65%+ max Charges",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1526933524",
+     "min": 0,
+     "mau": "Instant Recovery"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 2.0,
+   "don_vi": "chaos",
+   "dang_treo": 76,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1526933524",
+        "value": {}
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 95%+ Mana Recovered, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1811130680",
+     "min": 95,
+     "mau": "#% increased Mana Recovered"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.45,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 98,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1811130680",
+        "value": {
+         "min": 95
+        }
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Mana Flask 95%+ Mana Recovered, 65%+ max Charges",
+   "lop": [
+    "Mana Flasks"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_1811130680",
+     "min": 95,
+     "mau": "#% increased Mana Recovered"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.48,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 129,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_1811130680",
+        "value": {
+         "min": 95
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.mana"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm 450+ Guard",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2676834156",
+     "min": 450,
+     "mau": "Also grants # Guard"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 5.0,
+   "gia_den": 7.0,
+   "don_vi": "chaos",
+   "dang_treo": 2672,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2676834156",
+        "value": {
+         "min": 450
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm 450+ Guard, 0.25+ Charge mỗi giây",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2676834156",
+     "min": 450,
+     "mau": "Also grants # Guard"
+    },
+    {
+     "stat": "stat_1873752457",
+     "min": 0.25,
+     "mau": "Gains # Charges per Second"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 10.0,
+   "gia_den": 14.4,
+   "don_vi": "chaos",
+   "dang_treo": 246,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2676834156",
+        "value": {
+         "min": 450
+        }
+       },
+       {
+        "id": "explicit.stat_1873752457",
+        "value": {
+         "min": 0.25
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm 450+ Guard, 65%+ max Charges",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2676834156",
+     "min": 450,
+     "mau": "Also grants # Guard"
+    },
+    {
+     "stat": "stat_1366840608",
+     "min": 65,
+     "mau": "#% increased maximum Charges"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 4.3,
+   "gia_den": 7.0,
+   "don_vi": "div",
+   "dang_treo": 103,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2676834156",
+        "value": {
+         "min": 450
+        }
+       },
+       {
+        "id": "explicit.stat_1366840608",
+        "value": {
+         "min": 65
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 3.2,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm 450+ Guard, 60%+ Charges gained",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2676834156",
+     "min": 450,
+     "mau": "Also grants # Guard"
+    },
+    {
+     "stat": "stat_3196823591",
+     "min": 60,
+     "mau": "#% increased Charges gained"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 2.0,
+   "gia_den": 3.0,
+   "don_vi": "div",
+   "dang_treo": 169,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2676834156",
+        "value": {
+         "min": 450
+        }
+       },
+       {
+        "id": "explicit.stat_3196823591",
+        "value": {
+         "min": 60
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tran_div": 1.5,
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
+  },
+  {
+   "ten": "Charm hồi 340+ Life",
+   "lop": [
+    "Charms"
+   ],
+   "do_hiem": [
+    "Magic",
+    "Rare"
+   ],
+   "ilvl_min": 0,
+   "mod": [
+    {
+     "stat": "stat_2365392475",
+     "min": 340,
+     "mau": "Recover # Life when Used"
+    }
+   ],
+   "mod_mot_trong": [],
+   "gia_tu": 0.21,
+   "gia_den": 1.0,
+   "don_vi": "chaos",
+   "dang_treo": 1007,
+   "ghi_chu": "",
+   "trade": {
+    "status": {
+     "option": "securable"
+    },
+    "stats": [
+     {
+      "type": "and",
+      "filters": [
+       {
+        "id": "explicit.stat_2365392475",
+        "value": {
+         "min": 340
+        }
+       }
+      ]
+     }
+    ],
+    "filters": {
+     "type_filters": {
+      "filters": {
+       "category": {
+        "option": "flask.charm"
+       },
+       "rarity": {
+        "option": "nonunique"
+       }
+      }
+     },
+     "misc_filters": {
+      "filters": {
+       "corrupted": {
+        "option": "false"
+       }
+      }
+     }
+    }
+   },
+   "tu_ban": 8,
+   "ngay": "2026-12-31"
   }
  ],
  "unique": [
@@ -43189,5 +46870,5 @@
   "chaos_moi_div": 14.4,
   "ex_moi_chaos": 29.0
  },
- "ban": 7
+ "ban": 8
 }
