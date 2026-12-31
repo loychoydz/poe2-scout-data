@@ -1,0 +1,5799 @@
+{
+"ngay": "2026-12-31",
+"league": "Conquerors of Wraeclast",
+"nguon": "poe.ninja",
+"bang_gia": {
+"ngay": "2026-12-30",
+"ban": 7
+},
+"unique": [
+{
+"ten": "Ab Aeterno",
+"base": "Grand Cuisses",
+"gia": 0.29,
+"don_vi": "chaos",
+"dang_treo": 462
+},
+{
+"ten": "Ab Aeterno",
+"base": "Runemastered Grand Cuisses",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 8
+},
+{
+"ten": "Abyssus",
+"base": "Goliath Greathelm",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 3048
+},
+{
+"ten": "Abyssus",
+"base": "Runemastered Goliath Greathelm",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 30
+},
+{
+"ten": "Adonia's Ego",
+"base": "Siphoning Wand",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 3492
+},
+{
+"ten": "Aegis Aurora",
+"base": "Deified Crest Shield",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 2719
+},
+{
+"ten": "Aegis Aurora",
+"base": "Runemastered Deified Crest Shield",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 26
+},
+{
+"ten": "Against the Darkness",
+"base": "Time-Lost Diamond",
+"gia": 3.98,
+"don_vi": "div",
+"dang_treo": 3098
+},
+{
+"ten": "Agnar",
+"base": "Runemastered Vampiric Longsword",
+"gia": 2.96,
+"don_vi": "div",
+"dang_treo": 805
+},
+{
+"ten": "Agnar",
+"base": "Vampiric Longsword",
+"gia": 2.67,
+"don_vi": "div",
+"dang_treo": 4776
+},
+{
+"ten": "Ako's Answer",
+"base": "Barrier Quarterstaff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1849
+},
+{
+"ten": "Alkem Eira",
+"base": "Blazon Crest Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4291
+},
+{
+"ten": "Alkem Eira",
+"base": "Runemastered Blazon Crest Shield",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "Alpha's Howl",
+"base": "Plumed Cap",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 3522
+},
+{
+"ten": "Alpha's Howl",
+"base": "Runemastered Plumed Cap",
+"gia": 1.47,
+"don_vi": "div",
+"dang_treo": 78
+},
+{
+"ten": "Amor Mandragora",
+"base": "Changeling Talisman",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8870
+},
+{
+"ten": "Amor Mandragora",
+"base": "Runeforged Changeling Talisman",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 63
+},
+{
+"ten": "Ancestral Arbalest",
+"base": "Piercing Crossbow",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 1371
+},
+{
+"ten": "Ancestral Arbalest",
+"base": "Runeforged Piercing Crossbow",
+"gia": 12.29,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Andvarius",
+"base": "Gold Ring",
+"gia": 2.59,
+"don_vi": "chaos",
+"dang_treo": 3177
+},
+{
+"ten": "Anoint in Blood",
+"base": "Irradiated Tablet",
+"gia": 4.0,
+"don_vi": "div",
+"dang_treo": 510
+},
+{
+"ten": "Apep's Supremacy",
+"base": "Runemastered Voodoo Focus",
+"gia": 10.11,
+"don_vi": "chaos",
+"dang_treo": 30
+},
+{
+"ten": "Apep's Supremacy",
+"base": "Voodoo Focus",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1419
+},
+{
+"ten": "Apron of Emiran",
+"base": "Hermit Garb",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6003
+},
+{
+"ten": "Apron of Emiran",
+"base": "Runemastered Hermit Garb",
+"gia": 6.71,
+"don_vi": "chaos",
+"dang_treo": 80
+},
+{
+"ten": "Arakaali's Gift",
+"base": "Antidote Charm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7420
+},
+{
+"ten": "Arvil's Wheel",
+"base": "Hardwood Targe",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8519
+},
+{
+"ten": "Arvil's Wheel",
+"base": "Runemastered Hardwood Targe",
+"gia": 7.64,
+"don_vi": "chaos",
+"dang_treo": 49
+},
+{
+"ten": "Ashcaller",
+"base": "Searing Wand",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 6386
+},
+{
+"ten": "Ashrend",
+"base": "Pathfinder Coat",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1333
+},
+{
+"ten": "Ashrend",
+"base": "Runemastered Pathfinder Coat",
+"gia": 3.5,
+"don_vi": "chaos",
+"dang_treo": 14
+},
+{
+"ten": "Asphyxia's Wrath",
+"base": "Broadhead Quiver",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 3635
+},
+{
+"ten": "Assailum",
+"base": "Closed Helm",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 1974
+},
+{
+"ten": "Astramentis",
+"base": "Stellar Amulet",
+"gia": 1.2,
+"don_vi": "div",
+"dang_treo": 4382
+},
+{
+"ten": "Atsak's Sight",
+"base": "Runemastered Veiled Mask",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 95
+},
+{
+"ten": "Atsak's Sight",
+"base": "Veiled Mask",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8552
+},
+{
+"ten": "Atziri's Acuity",
+"base": "Moulded Mitts",
+"gia": 0.48,
+"don_vi": "chaos",
+"dang_treo": 2906
+},
+{
+"ten": "Atziri's Acuity",
+"base": "Runemastered Moulded Mitts",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 35
+},
+{
+"ten": "Atziri's Contempt",
+"base": "Pronged Spear",
+"gia": 0.52,
+"don_vi": "chaos",
+"dang_treo": 7721
+},
+{
+"ten": "Atziri's Disdain",
+"base": "Gold Circlet",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9830
+},
+{
+"ten": "Atziri's Disdain",
+"base": "Runemastered Gold Circlet",
+"gia": 5.95,
+"don_vi": "chaos",
+"dang_treo": 51
+},
+{
+"ten": "Atziri's Rule",
+"base": "Reflecting Staff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3106
+},
+{
+"ten": "Atziri's Splendour",
+"base": "Runemastered Sacrificial Regalia",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 31
+},
+{
+"ten": "Atziri's Splendour",
+"base": "Sacrificial Regalia",
+"gia": 0.18,
+"don_vi": "chaos",
+"dang_treo": 7792
+},
+{
+"ten": "Atziri's Step",
+"base": "Cinched Boots",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 8265
+},
+{
+"ten": "Atziri's Step",
+"base": "Runemastered Cinched Boots",
+"gia": 11.72,
+"don_vi": "chaos",
+"dang_treo": 39
+},
+{
+"ten": "Aurseize",
+"base": "Layered Gauntlets",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1578
+},
+{
+"ten": "Aurseize",
+"base": "Runemastered Layered Gauntlets",
+"gia": 5.77,
+"don_vi": "chaos",
+"dang_treo": 25
+},
+{
+"ten": "Beacon of Azis",
+"base": "Solar Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9930
+},
+{
+"ten": "Beetlebite",
+"base": "Runemastered Threaded Shoes",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 69
+},
+{
+"ten": "Beetlebite",
+"base": "Threaded Shoes",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8725
+},
+{
+"ten": "Beira's Anguish",
+"base": "Dousing Charm",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 5396
+},
+{
+"ten": "Belly of the Beast",
+"base": "Explorer Armour",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 5394
+},
+{
+"ten": "Belly of the Beast",
+"base": "Runemastered Explorer Armour",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 108
+},
+{
+"ten": "Belmund's Bandolier",
+"base": "Loaded Belt",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 4878
+},
+{
+"ten": "Belmund's Bane",
+"base": "Winged Dagger",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 4291
+},
+{
+"ten": "Benevolence",
+"base": "Commander Sword",
+"gia": 1.63,
+"don_vi": "div",
+"dang_treo": 7050
+},
+{
+"ten": "Berek's Grip",
+"base": "Two-Stone Ring",
+"gia": 5.0,
+"don_vi": "chaos",
+"dang_treo": 4752
+},
+{
+"ten": "Berek's Pass",
+"base": "Two-Stone Ring",
+"gia": 1.34,
+"don_vi": "chaos",
+"dang_treo": 3230
+},
+{
+"ten": "Berek's Respite",
+"base": "Two-Stone Ring",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 3464
+},
+{
+"ten": "Beyond Reach",
+"base": "Visceral Quiver",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1469
+},
+{
+"ten": "Bijouborne",
+"base": "Double Belt",
+"gia": 0.07,
+"don_vi": "chaos",
+"dang_treo": 7152
+},
+{
+"ten": "Birth of Fury",
+"base": "Runemastered Stone Greaves",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 138
+},
+{
+"ten": "Birth of Fury",
+"base": "Stone Greaves",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9068
+},
+{
+"ten": "Birthright Buckle",
+"base": "Wide Belt",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 20572
+},
+{
+"ten": "Bitterbloom",
+"base": "Feathered Robe",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5797
+},
+{
+"ten": "Bitterbloom",
+"base": "Runemastered Feathered Robe",
+"gia": 0.73,
+"don_vi": "chaos",
+"dang_treo": 17
+},
+{
+"ten": "Black Sun Crest",
+"base": "Runemastered Wrapped Greathelm",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 98
+},
+{
+"ten": "Black Sun Crest",
+"base": "Wrapped Greathelm",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 15226
+},
+{
+"ten": "Blackbraid",
+"base": "Fur Plate",
+"gia": 0.3,
+"don_vi": "chaos",
+"dang_treo": 6631
+},
+{
+"ten": "Blackbraid",
+"base": "Runeforged Fur Plate",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 121
+},
+{
+"ten": "Blackflame",
+"base": "Amethyst Ring",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 7349
+},
+{
+"ten": "Blackgleam",
+"base": "Fire Quiver",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6149
+},
+{
+"ten": "Blackheart",
+"base": "Iron Ring",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 8365
+},
+{
+"ten": "Blistering Bond",
+"base": "Ruby Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4317
+},
+{
+"ten": "Blood Price",
+"base": "Fierce Greathelm",
+"gia": 0.44,
+"don_vi": "chaos",
+"dang_treo": 5863
+},
+{
+"ten": "Blood Price",
+"base": "Runemastered Fierce Greathelm",
+"gia": 7.64,
+"don_vi": "chaos",
+"dang_treo": 450
+},
+{
+"ten": "Blood of the Warrior",
+"base": "Gargantuan Life Flask",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8360
+},
+{
+"ten": "Bloodbarrier",
+"base": "Iron Buckler",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 878
+},
+{
+"ten": "Bloodbarrier",
+"base": "Runemastered Iron Buckler",
+"gia": 5.26,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "Blueflame Bracers",
+"base": "Goldcast Cuffs",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6235
+},
+{
+"ten": "Blueflame Bracers",
+"base": "Runemastered Goldcast Cuffs",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 665
+},
+{
+"ten": "Bluetongue",
+"base": "Runeforged Shortsword",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 75
+},
+{
+"ten": "Bluetongue",
+"base": "Shortsword",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7536
+},
+{
+"ten": "Bonemeld",
+"base": "Gold Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 12120
+},
+{
+"ten": "Bones of Ullr",
+"base": "Lattice Sandals",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Bones of Ullr",
+"base": "Runemastered Lattice Sandals",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 166
+},
+{
+"ten": "Brain Rattler",
+"base": "Runeforged Studded Greatclub",
+"gia": 7.0,
+"don_vi": "chaos",
+"dang_treo": 21
+},
+{
+"ten": "Brain Rattler",
+"base": "Runemastered Studded Greatclub",
+"gia": 10.33,
+"don_vi": "chaos",
+"dang_treo": 7
+},
+{
+"ten": "Brain Rattler",
+"base": "Studded Greatclub",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 953
+},
+{
+"ten": "Bramblejack",
+"base": "Runemastered Rusted Cuirass",
+"gia": 0.43,
+"don_vi": "chaos",
+"dang_treo": 44
+},
+{
+"ten": "Bramblejack",
+"base": "Rusted Cuirass",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7716
+},
+{
+"ten": "Breath of the Mountains",
+"base": "Sapphire Charm",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7223
+},
+{
+"ten": "Briarpatch",
+"base": "Laced Boots",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 5828
+},
+{
+"ten": "Briarpatch",
+"base": "Runemastered Laced Boots",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 28
+},
+{
+"ten": "Briskwrap",
+"base": "Rhoahide Coat",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Briskwrap",
+"base": "Runemastered Rhoahide Coat",
+"gia": 0.93,
+"don_vi": "chaos",
+"dang_treo": 42
+},
+{
+"ten": "Bristleboar",
+"base": "Leather Vest",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8164
+},
+{
+"ten": "Bristleboar",
+"base": "Runemastered Leather Vest",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 79
+},
+{
+"ten": "Bronzebeard",
+"base": "Horned Crown",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4575
+},
+{
+"ten": "Bronzebeard",
+"base": "Runemastered Horned Crown",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Brutus' Lead Sprinkler",
+"base": "Morning Star",
+"gia": 6.0,
+"don_vi": "chaos",
+"dang_treo": 5441
+},
+{
+"ten": "Brutus' Lead Sprinkler",
+"base": "Runeforged Morning Star",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 156
+},
+{
+"ten": "Brynhand's Mark",
+"base": "Runeforged Wooden Club",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 34
+},
+{
+"ten": "Brynhand's Mark",
+"base": "Runemastered Wooden Club",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Brynhand's Mark",
+"base": "Wooden Club",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9656
+},
+{
+"ten": "Bursting Decay",
+"base": "Unset Ring",
+"gia": 9.0,
+"don_vi": "div",
+"dang_treo": 47
+},
+{
+"ten": "Bushwhack",
+"base": "Lizardscale Boots",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Bushwhack",
+"base": "Runemastered Lizardscale Boots",
+"gia": 3.31,
+"don_vi": "chaos",
+"dang_treo": 103
+},
+{
+"ten": "Byrnabas",
+"base": "Wide Belt",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 8992
+},
+{
+"ten": "Cadiro's Gambit",
+"base": "Primed Quiver",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 1222
+},
+{
+"ten": "Caged Mammoth",
+"base": "Runemastered Titan Mitts",
+"gia": 2.47,
+"don_vi": "chaos",
+"dang_treo": 34
+},
+{
+"ten": "Caged Mammoth",
+"base": "Titan Mitts",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7373
+},
+{
+"ten": "Calgyra's Arc",
+"base": "Ornate Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4180
+},
+{
+"ten": "Calgyra's Arc",
+"base": "Runemastered Ornate Buckler",
+"gia": 0.82,
+"don_vi": "chaos",
+"dang_treo": 8
+},
+{
+"ten": "Call of the Brotherhood",
+"base": "Topaz Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8577
+},
+{
+"ten": "Candlemaker",
+"base": "Runemastered Sombre Gloves",
+"gia": 6.71,
+"don_vi": "chaos",
+"dang_treo": 116
+},
+{
+"ten": "Candlemaker",
+"base": "Sombre Gloves",
+"gia": 0.34,
+"don_vi": "chaos",
+"dang_treo": 8718
+},
+{
+"ten": "Carnage Heart",
+"base": "Amber Amulet",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2970
+},
+{
+"ten": "Carrion Call",
+"base": "Engraved Focus",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6585
+},
+{
+"ten": "Carrion Call",
+"base": "Runemastered Engraved Focus",
+"gia": 2.87,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Cat O' Nine Tails",
+"base": "Utility Belt",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 4012
+},
+{
+"ten": "Chainsting",
+"base": "Hunting Spear",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3967
+},
+{
+"ten": "Chainsting",
+"base": "Runeforged Hunting Spear",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 18
+},
+{
+"ten": "Chernobog's Pillar",
+"base": "Blacksteel Tower Shield",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 6467
+},
+{
+"ten": "Chernobog's Pillar",
+"base": "Runemastered Blacksteel Tower Shield",
+"gia": 1.76,
+"don_vi": "div",
+"dang_treo": 56
+},
+{
+"ten": "Chober Chaber",
+"base": "Leaden Greathammer",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9304
+},
+{
+"ten": "Chober Chaber",
+"base": "Runeforged Leaden Greathammer",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 172
+},
+{
+"ten": "Choir of the Storm",
+"base": "Jade Amulet",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 2031
+},
+{
+"ten": "Clear Skies",
+"base": "Delirium Tablet",
+"gia": 0.2,
+"don_vi": "chaos",
+"dang_treo": 10084
+},
+{
+"ten": "Cloak of Defiance",
+"base": "Havoc Raiment",
+"gia": 0.18,
+"don_vi": "chaos",
+"dang_treo": 5211
+},
+{
+"ten": "Cloak of Defiance",
+"base": "Runemastered Havoc Raiment",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 22
+},
+{
+"ten": "Cloak of Flame",
+"base": "Runemastered Silk Robe",
+"gia": 9.09,
+"don_vi": "chaos",
+"dang_treo": 38
+},
+{
+"ten": "Cloak of Flame",
+"base": "Silk Robe",
+"gia": 1.61,
+"don_vi": "chaos",
+"dang_treo": 2795
+},
+{
+"ten": "Coat of Red",
+"base": "Chain Mail",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7408
+},
+{
+"ten": "Coat of Red",
+"base": "Runemastered Chain Mail",
+"gia": 0.71,
+"don_vi": "chaos",
+"dang_treo": 38
+},
+{
+"ten": "Collapsing Horizon",
+"base": "Aeonic Quarterstaff",
+"gia": 0.9,
+"don_vi": "chaos",
+"dang_treo": 1985
+},
+{
+"ten": "Constricting Command",
+"base": "Runemastered Viper Cap",
+"gia": 1.2,
+"don_vi": "div",
+"dang_treo": 72
+},
+{
+"ten": "Constricting Command",
+"base": "Viper Cap",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 3387
+},
+{
+"ten": "Controlled Metamorphosis",
+"base": "Diamond",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 2909
+},
+{
+"ten": "Cornathaum",
+"base": "Heavy Crown",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 1253
+},
+{
+"ten": "Cornathaum",
+"base": "Runemastered Heavy Crown",
+"gia": 8.66,
+"don_vi": "chaos",
+"dang_treo": 12
+},
+{
+"ten": "Corona of the Red Sun",
+"base": "Runemastered Warrior Greathelm",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 47
+},
+{
+"ten": "Corona of the Red Sun",
+"base": "Warrior Greathelm",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10591
+},
+{
+"ten": "Corpsewade",
+"base": "Iron Greaves",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7453
+},
+{
+"ten": "Corpsewade",
+"base": "Runemastered Iron Greaves",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 72
+},
+{
+"ten": "Cospri's Will",
+"base": "Assassin Garb",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 4052
+},
+{
+"ten": "Cospri's Will",
+"base": "Runemastered Assassin Garb",
+"gia": 8.41,
+"don_vi": "chaos",
+"dang_treo": 65
+},
+{
+"ten": "Couture of Crimson",
+"base": "Gilded Vestments",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2160
+},
+{
+"ten": "Couture of Crimson",
+"base": "Runemastered Gilded Vestments",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 22
+},
+{
+"ten": "Coward's Legacy",
+"base": "Mail Belt",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 4398
+},
+{
+"ten": "Cracklecreep",
+"base": "Ruby Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 11094
+},
+{
+"ten": "Cradle of Blood",
+"base": "Anemic Flask",
+"gia": 1.49,
+"don_vi": "div",
+"dang_treo": 5507
+},
+{
+"ten": "Crest of Ardura",
+"base": "Jingling Crest Shield",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 7734
+},
+{
+"ten": "Crest of Ardura",
+"base": "Runemastered Jingling Crest Shield",
+"gia": 11.89,
+"don_vi": "chaos",
+"dang_treo": 92
+},
+{
+"ten": "Crown of Eyes",
+"base": "Runemastered Vermeil Circlet",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 59
+},
+{
+"ten": "Crown of Eyes",
+"base": "Vermeil Circlet",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 4659
+},
+{
+"ten": "Crown of Thorns",
+"base": "Runemastered Twig Circlet",
+"gia": 0.29,
+"don_vi": "chaos",
+"dang_treo": 18
+},
+{
+"ten": "Crown of Thorns",
+"base": "Twig Circlet",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 11188
+},
+{
+"ten": "Crown of the Pale King",
+"base": "Cultist Crown",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5433
+},
+{
+"ten": "Crown of the Pale King",
+"base": "Runemastered Cultist Crown",
+"gia": 3.74,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "Crown of the Victor",
+"base": "Iron Crown",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 2423
+},
+{
+"ten": "Crown of the Victor",
+"base": "Runemastered Iron Crown",
+"gia": 1.07,
+"don_vi": "chaos",
+"dang_treo": 61
+},
+{
+"ten": "Cruel Hegemony",
+"base": "Overseer Tablet",
+"gia": 0.12,
+"don_vi": "chaos",
+"dang_treo": 5179
+},
+{
+"ten": "Cursecarver",
+"base": "Acrid Wand",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8896
+},
+{
+"ten": "Daevata's Wind",
+"base": "Runeforged War Spear",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 46
+},
+{
+"ten": "Daevata's Wind",
+"base": "War Spear",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5761
+},
+{
+"ten": "Daresso's Defiance",
+"base": "Gladiator Armour",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Daresso's Defiance",
+"base": "Runemastered Gladiator Armour",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 51
+},
+{
+"ten": "Darkness Enthroned",
+"base": "Fine Belt",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 17536
+},
+{
+"ten": "Darkray Vectors",
+"base": "Braced Sabatons",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1996
+},
+{
+"ten": "Darkray Vectors",
+"base": "Runemastered Braced Sabatons",
+"gia": 11.72,
+"don_vi": "chaos",
+"dang_treo": 27
+},
+{
+"ten": "Death Articulated",
+"base": "Ornate Gauntlets",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 139
+},
+{
+"ten": "Death Rush",
+"base": "Emerald Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4674
+},
+{
+"ten": "Death's Hand",
+"base": "Clasped Sceptre",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8658
+},
+{
+"ten": "Death's Harp",
+"base": "Dualstring Bow",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1826
+},
+{
+"ten": "Death's Harp",
+"base": "Runeforged Dualstring Bow",
+"gia": 7.1,
+"don_vi": "chaos",
+"dang_treo": 22
+},
+{
+"ten": "Deathblow",
+"base": "Doubled Gauntlets",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 3442
+},
+{
+"ten": "Deathblow",
+"base": "Runemastered Doubled Gauntlets",
+"gia": 8.32,
+"don_vi": "chaos",
+"dang_treo": 20
+},
+{
+"ten": "Deathrattle",
+"base": "Runemastered Twig Focus",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 21
+},
+{
+"ten": "Deathrattle",
+"base": "Twig Focus",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6030
+},
+{
+"ten": "Decree of Acuity",
+"base": "Ancient Visor",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 4996
+},
+{
+"ten": "Decree of Acuity",
+"base": "Runemastered Ancient Visor",
+"gia": 3.59,
+"don_vi": "chaos",
+"dang_treo": 67
+},
+{
+"ten": "Decree of Flight",
+"base": "Ancient Leggings",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 5293
+},
+{
+"ten": "Decree of Flight",
+"base": "Runemastered Ancient Leggings",
+"gia": 0.99,
+"don_vi": "div",
+"dang_treo": 50
+},
+{
+"ten": "Decree of Loyalty",
+"base": "Ancient Mail",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4237
+},
+{
+"ten": "Decree of Loyalty",
+"base": "Runemastered Ancient Mail",
+"gia": 3.27,
+"don_vi": "chaos",
+"dang_treo": 8
+},
+{
+"ten": "Defiance of Destiny",
+"base": "Jade Amulet",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 7198
+},
+{
+"ten": "Deidbell",
+"base": "Elite Greathelm",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5611
+},
+{
+"ten": "Deidbell",
+"base": "Runemastered Elite Greathelm",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 23
+},
+{
+"ten": "Demon Stitcher",
+"base": "Intricate Gloves",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6380
+},
+{
+"ten": "Demon Stitcher",
+"base": "Runemastered Intricate Gloves",
+"gia": 1.84,
+"don_vi": "chaos",
+"dang_treo": 29
+},
+{
+"ten": "Dionadair",
+"base": "Runemastered Splintered Tower Shield",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 12
+},
+{
+"ten": "Dionadair",
+"base": "Splintered Tower Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6740
+},
+{
+"ten": "Doedre's Damning",
+"base": "Lazuli Ring",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 2396
+},
+{
+"ten": "Doedre's Tenure",
+"base": "Runemastered Stitched Gloves",
+"gia": 1.67,
+"don_vi": "chaos",
+"dang_treo": 74
+},
+{
+"ten": "Doedre's Tenure",
+"base": "Stitched Gloves",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9891
+},
+{
+"ten": "Doomfletch",
+"base": "Composite Bow",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 965
+},
+{
+"ten": "Doomfletch",
+"base": "Runeforged Composite Bow",
+"gia": 2.07,
+"don_vi": "div",
+"dang_treo": 54
+},
+{
+"ten": "Doomgate",
+"base": "Braced Tower Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8364
+},
+{
+"ten": "Doomgate",
+"base": "Runemastered Braced Tower Shield",
+"gia": 0.99,
+"don_vi": "chaos",
+"dang_treo": 27
+},
+{
+"ten": "Doryani's Prototype",
+"base": "Runemastered Scale Mail",
+"gia": 4.76,
+"don_vi": "chaos",
+"dang_treo": 14
+},
+{
+"ten": "Doryani's Prototype",
+"base": "Scale Mail",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1628
+},
+{
+"ten": "Double Vision",
+"base": "Dyad Crossbow",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10301
+},
+{
+"ten": "Double Vision",
+"base": "Runeforged Dyad Crossbow",
+"gia": 5.0,
+"don_vi": "chaos",
+"dang_treo": 29
+},
+{
+"ten": "Double Vision",
+"base": "Runemastered Dyad Crossbow",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 74
+},
+{
+"ten": "Dreadfist",
+"base": "Bolstered Mitts",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7250
+},
+{
+"ten": "Dreadfist",
+"base": "Runemastered Bolstered Mitts",
+"gia": 4.06,
+"don_vi": "chaos",
+"dang_treo": 50
+},
+{
+"ten": "Dreadroar",
+"base": "Bloodstone Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4947
+},
+{
+"ten": "Dream Fragments",
+"base": "Sapphire Ring",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 2437
+},
+{
+"ten": "Dreamer's Benediction",
+"base": "Runemastered Spiral Wraps",
+"gia": 4.67,
+"don_vi": "chaos",
+"dang_treo": 26
+},
+{
+"ten": "Dreamer's Benediction",
+"base": "Spiral Wraps",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9340
+},
+{
+"ten": "Drillneck",
+"base": "Penetrating Quiver",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7805
+},
+{
+"ten": "Duality",
+"base": "Runemastered Warding Quarterstaff",
+"gia": 2.98,
+"don_vi": "chaos",
+"dang_treo": 1522
+},
+{
+"ten": "Duality",
+"base": "Warding Quarterstaff",
+"gia": 0.56,
+"don_vi": "chaos",
+"dang_treo": 7449
+},
+{
+"ten": "Dunkelhalt",
+"base": "Leather Buckler",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6687
+},
+{
+"ten": "Dunkelhalt",
+"base": "Runemastered Leather Buckler",
+"gia": 2.8,
+"don_vi": "chaos",
+"dang_treo": 14
+},
+{
+"ten": "Dusk Vigil",
+"base": "Ashen Staff",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 13376
+},
+{
+"ten": "Duskblight",
+"base": "Bold Sabatons",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Duskblight",
+"base": "Runemastered Bold Sabatons",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 55
+},
+{
+"ten": "Dustbloom",
+"base": "Runemastered Studded Vest",
+"gia": 0.94,
+"don_vi": "chaos",
+"dang_treo": 37
+},
+{
+"ten": "Dustbloom",
+"base": "Studded Vest",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9422
+},
+{
+"ten": "Earthbound",
+"base": "Voltaic Staff",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8742
+},
+{
+"ten": "Edge of Confluence",
+"base": "Arced Blade",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6091
+},
+{
+"ten": "Edge of Confluence",
+"base": "Runeforged Arced Blade",
+"gia": 6.0,
+"don_vi": "chaos",
+"dang_treo": 59
+},
+{
+"ten": "Edyrn's Tusks",
+"base": "Iron Cuirass",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8810
+},
+{
+"ten": "Edyrn's Tusks",
+"base": "Runemastered Iron Cuirass",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 141
+},
+{
+"ten": "Effigy of Cruelty",
+"base": "Antler Focus",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1322
+},
+{
+"ten": "Effigy of Cruelty",
+"base": "Runemastered Antler Focus",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 36
+},
+{
+"ten": "Elevore",
+"base": "Hunter Hood",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 1912
+},
+{
+"ten": "Elevore",
+"base": "Runemastered Hunter Hood",
+"gia": 1.01,
+"don_vi": "div",
+"dang_treo": 33
+},
+{
+"ten": "Elysium",
+"base": "Sickle Sword",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 14694
+},
+{
+"ten": "Empire's Grasp",
+"base": "Runemastered Titan Mitts",
+"gia": 1.82,
+"don_vi": "chaos",
+"dang_treo": 24
+},
+{
+"ten": "Empire's Grasp",
+"base": "Titan Mitts",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 5802
+},
+{
+"ten": "Enezun's Charge",
+"base": "Volatile Wand",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6773
+},
+{
+"ten": "Enfolding Dawn",
+"base": "Pilgrim Vestments",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7809
+},
+{
+"ten": "Enfolding Dawn",
+"base": "Runemastered Pilgrim Vestments",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 160
+},
+{
+"ten": "Erian's Cobble",
+"base": "Guarded Helm",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Erian's Cobble",
+"base": "Runemastered Guarded Helm",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 48
+},
+{
+"ten": "Ervig's Cane",
+"base": "Druidic Staff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3060
+},
+{
+"ten": "Eshtera's Path",
+"base": "Ring",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 255
+},
+{
+"ten": "Essentia Sanguis",
+"base": "Furtive Wraps",
+"gia": 0.33,
+"don_vi": "chaos",
+"dang_treo": 4768
+},
+{
+"ten": "Essentia Sanguis",
+"base": "Runemastered Furtive Wraps",
+"gia": 0.97,
+"don_vi": "div",
+"dang_treo": 17
+},
+{
+"ten": "Eventide Petals",
+"base": "Runemastered Veridical Chain",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 1078
+},
+{
+"ten": "Eventide Petals",
+"base": "Veridical Chain",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 7962
+},
+{
+"ten": "Evergrasping Ring",
+"base": "Pearl Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8016
+},
+{
+"ten": "Eye of Chayula",
+"base": "Gold Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1345
+},
+{
+"ten": "Eyes of the Runefather",
+"base": "Runemastered Venerable Defender",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 331
+},
+{
+"ten": "Eyes of the Runefather",
+"base": "Venerable Defender",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1921
+},
+{
+"ten": "Ezomyte Peak",
+"base": "Runemastered Soldier Greathelm",
+"gia": 1.43,
+"don_vi": "chaos",
+"dang_treo": 25
+},
+{
+"ten": "Ezomyte Peak",
+"base": "Soldier Greathelm",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9876
+},
+{
+"ten": "Facebreaker",
+"base": "Runemastered Stocky Mitts",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 34
+},
+{
+"ten": "Facebreaker",
+"base": "Stocky Mitts",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 2938
+},
+{
+"ten": "Fairgraves' Curse",
+"base": "Artillery Bow",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 11124
+},
+{
+"ten": "Feathered Fortress",
+"base": "Crescent Targe",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6660
+},
+{
+"ten": "Feathered Fortress",
+"base": "Runemastered Crescent Targe",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 36
+},
+{
+"ten": "Fellflight",
+"base": "Stellar Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6221
+},
+{
+"ten": "Fidelio",
+"base": "Runemastered Shaded Mask",
+"gia": 2.27,
+"don_vi": "div",
+"dang_treo": 4
+},
+{
+"ten": "Fidelio",
+"base": "Shaded Mask",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 1318
+},
+{
+"ten": "Fireflower",
+"base": "Solar Amulet",
+"gia": 2.29,
+"don_vi": "chaos",
+"dang_treo": 5794
+},
+{
+"ten": "Fixation of Yix",
+"base": "Stellar Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 13985
+},
+{
+"ten": "Flesh Crucible",
+"base": "Diamond",
+"gia": 5.0,
+"don_vi": "chaos",
+"dang_treo": 5354
+},
+{
+"ten": "Font of Power",
+"base": "Omen Sceptre",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5825
+},
+{
+"ten": "For Utopia",
+"base": "Stone Charm",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 832
+},
+{
+"ten": "Forgotten Warden",
+"base": "Primal Markings",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Forgotten Warden",
+"base": "Runemastered Primal Markings",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 61
+},
+{
+"ten": "Forsaken Bangle",
+"base": "Amethyst Charm",
+"gia": 0.43,
+"don_vi": "chaos",
+"dang_treo": 3651
+},
+{
+"ten": "Foxshade",
+"base": "Quilted Vest",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6898
+},
+{
+"ten": "Foxshade",
+"base": "Runemastered Quilted Vest",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 44
+},
+{
+"ten": "Freedom of Faith",
+"base": "Ritual Tablet",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 17466
+},
+{
+"ten": "From Nothing",
+"base": "Diamond",
+"gia": 0.74,
+"don_vi": "chaos",
+"dang_treo": 11923
+},
+{
+"ten": "Frostbreath",
+"base": "Runeforged Slim Mace",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 41
+},
+{
+"ten": "Frostbreath",
+"base": "Slim Mace",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5274
+},
+{
+"ten": "Fury of the King",
+"base": "Ashbark Talisman",
+"gia": 1.29,
+"don_vi": "chaos",
+"dang_treo": 4582
+},
+{
+"ten": "Gamblesprint",
+"base": "Embossed Boots",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5948
+},
+{
+"ten": "Gamblesprint",
+"base": "Runemastered Embossed Boots",
+"gia": 1.02,
+"don_vi": "chaos",
+"dang_treo": 33
+},
+{
+"ten": "Gatecrasher",
+"base": "Runeforged Sturdy Crossbow",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 274
+},
+{
+"ten": "Gatecrasher",
+"base": "Sturdy Crossbow",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 13998
+},
+{
+"ten": "Geofri's Sanctuary",
+"base": "Revered Vestments",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9904
+},
+{
+"ten": "Ghostmarch",
+"base": "Runemastered Threaded Shoes",
+"gia": 7.98,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "Ghostmarch",
+"base": "Threaded Shoes",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1500
+},
+{
+"ten": "Ghostwrithe",
+"base": "Runemastered Tattered Robe",
+"gia": 6.71,
+"don_vi": "chaos",
+"dang_treo": 14
+},
+{
+"ten": "Ghostwrithe",
+"base": "Tattered Robe",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 1641
+},
+{
+"ten": "Gifts from Above",
+"base": "Prismatic Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6926
+},
+{
+"ten": "Glimpse of Chaos",
+"base": "Runemastered Tribal Mask",
+"gia": 11.63,
+"don_vi": "chaos",
+"dang_treo": 18
+},
+{
+"ten": "Glimpse of Chaos",
+"base": "Tribal Mask",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2859
+},
+{
+"ten": "Gloamgown",
+"base": "Elementalist Robe",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6443
+},
+{
+"ten": "Gloamgown",
+"base": "Runemastered Elementalist Robe",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 64
+},
+{
+"ten": "Gloomform",
+"base": "Runemastered Waxed Jacket",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 971
+},
+{
+"ten": "Gloomform",
+"base": "Waxed Jacket",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 14565
+},
+{
+"ten": "Glowswarm",
+"base": "Lazuli Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7901
+},
+{
+"ten": "Goldrim",
+"base": "Felt Cap",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 4678
+},
+{
+"ten": "Goldrim",
+"base": "Runemastered Felt Cap",
+"gia": 6.79,
+"don_vi": "chaos",
+"dang_treo": 31
+},
+{
+"ten": "Goldshaper",
+"base": "Construct Hammer",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 5257
+},
+{
+"ten": "Goregirdle",
+"base": "Plate Belt",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2889
+},
+{
+"ten": "Grand Spectrum",
+"base": "Emerald",
+"gia": 6.98,
+"don_vi": "div",
+"dang_treo": 111
+},
+{
+"ten": "Grand Spectrum",
+"base": "Ruby",
+"gia": 41.9,
+"don_vi": "div",
+"dang_treo": 75
+},
+{
+"ten": "Grand Spectrum",
+"base": "Sapphire",
+"gia": 25.0,
+"don_vi": "div",
+"dang_treo": 54
+},
+{
+"ten": "Grasp of Undeath",
+"base": "Galvanic Wand",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8131
+},
+{
+"ten": "Gravebind",
+"base": "Rope Cuffs",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1122
+},
+{
+"ten": "Gravebind",
+"base": "Runemastered Rope Cuffs",
+"gia": 5.6,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Greed's Embrace",
+"base": "Runemastered Vaal Cuirass",
+"gia": 2.46,
+"don_vi": "chaos",
+"dang_treo": 30
+},
+{
+"ten": "Greed's Embrace",
+"base": "Vaal Cuirass",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2157
+},
+{
+"ten": "Greentusk",
+"base": "Runeforged Sanctuary Sword",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 276
+},
+{
+"ten": "Greentusk",
+"base": "Sanctuary Sword",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 10211
+},
+{
+"ten": "Greymake",
+"base": "Brimmed Helm",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 4677
+},
+{
+"ten": "Greymake",
+"base": "Runemastered Brimmed Helm",
+"gia": 8.58,
+"don_vi": "chaos",
+"dang_treo": 42
+},
+{
+"ten": "Grip of Kulemak",
+"base": "Abyssal Signet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 100000
+},
+{
+"ten": "Grip of Winter",
+"base": "Firm Bracers",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Grip of Winter",
+"base": "Runemastered Firm Bracers",
+"gia": 0.56,
+"don_vi": "chaos",
+"dang_treo": 64
+},
+{
+"ten": "Guiding Palm of the Eye",
+"base": "Shrine Sceptre",
+"gia": 9.0,
+"don_vi": "chaos",
+"dang_treo": 956
+},
+{
+"ten": "Guiding Palm of the Heart",
+"base": "Shrine Sceptre",
+"gia": 9.0,
+"don_vi": "chaos",
+"dang_treo": 1099
+},
+{
+"ten": "Guiding Palm of the Mind",
+"base": "Shrine Sceptre",
+"gia": 8.0,
+"don_vi": "chaos",
+"dang_treo": 1075
+},
+{
+"ten": "Hand of Weeping Black",
+"base": "Rattling Sceptre",
+"gia": 0.07,
+"don_vi": "chaos",
+"dang_treo": 917
+},
+{
+"ten": "Hand of Wisdom and Action",
+"base": "Runemastered Spiral Wraps",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 16
+},
+{
+"ten": "Hand of Wisdom and Action",
+"base": "Spiral Wraps",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 949
+},
+{
+"ten": "Hateforge",
+"base": "Moulded Mitts",
+"gia": 3.0,
+"don_vi": "div",
+"dang_treo": 424
+},
+{
+"ten": "Hateforge",
+"base": "Runemastered Moulded Mitts",
+"gia": 6.0,
+"don_vi": "div",
+"dang_treo": 16
+},
+{
+"ten": "Headhunter",
+"base": "Heavy Belt",
+"gia": 298.0,
+"don_vi": "div",
+"dang_treo": 353
+},
+{
+"ten": "Heart of the Well",
+"base": "Diamond",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 100000
+},
+{
+"ten": "Heartbound Loop",
+"base": "Pearl Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5822
+},
+{
+"ten": "Heatshiver",
+"base": "Runemastered Velvet Cap",
+"gia": 0.98,
+"don_vi": "div",
+"dang_treo": 43
+},
+{
+"ten": "Heatshiver",
+"base": "Velvet Cap",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 2152
+},
+{
+"ten": "Heroic Tragedy",
+"base": "Timeless Jewel",
+"gia": 6.0,
+"don_vi": "div",
+"dang_treo": 13907
+},
+{
+"ten": "Hiltless",
+"base": "Arced Blade",
+"gia": 0.07,
+"don_vi": "chaos",
+"dang_treo": 8255
+},
+{
+"ten": "Hiltless",
+"base": "Runeforged Arced Blade",
+"gia": 8.0,
+"don_vi": "chaos",
+"dang_treo": 262
+},
+{
+"ten": "Hinekora's Sight",
+"base": "Stellar Amulet",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 8679
+},
+{
+"ten": "Hinekora's Will",
+"base": "Stellar Amulet",
+"gia": 1.99,
+"don_vi": "chaos",
+"dang_treo": 544
+},
+{
+"ten": "Hoghunt",
+"base": "Felled Greatclub",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9018
+},
+{
+"ten": "Hoghunt",
+"base": "Runeforged Felled Greatclub",
+"gia": 0.92,
+"don_vi": "chaos",
+"dang_treo": 38
+},
+{
+"ten": "Hoghunt",
+"base": "Runemastered Felled Greatclub",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "Horns of Brynden",
+"base": "Runemastered Rusted Greathelm",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 23
+},
+{
+"ten": "Horns of Brynden",
+"base": "Rusted Greathelm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2432
+},
+{
+"ten": "Horror's Flight",
+"base": "Engraved Bracers",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 3648
+},
+{
+"ten": "Hrimnor's Hymn",
+"base": "Oak Greathammer",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 2772
+},
+{
+"ten": "Hrimnor's Hymn",
+"base": "Runeforged Oak Greathammer",
+"gia": 9.0,
+"don_vi": "chaos",
+"dang_treo": 67
+},
+{
+"ten": "Hrimnor's Hymn",
+"base": "Runemastered Oak Greathammer",
+"gia": 9.0,
+"don_vi": "chaos",
+"dang_treo": 214
+},
+{
+"ten": "Hyrri's Ire",
+"base": "Adorned Coat",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 4932
+},
+{
+"ten": "Hyrri's Ire",
+"base": "Runemastered Adorned Coat",
+"gia": 2.5,
+"don_vi": "div",
+"dang_treo": 42
+},
+{
+"ten": "Hysseg's Claw",
+"base": "Familial Talisman",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10232
+},
+{
+"ten": "Hysseg's Claw",
+"base": "Runeforged Familial Talisman",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 65
+},
+{
+"ten": "Hysseg's Claw",
+"base": "Runemastered Familial Talisman",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 62
+},
+{
+"ten": "Icefang Orbit",
+"base": "Iron Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4853
+},
+{
+"ten": "Icetomb",
+"base": "Mail Vestments",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1250
+},
+{
+"ten": "Icetomb",
+"base": "Runemastered Mail Vestments",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 8
+},
+{
+"ten": "Idle Hands",
+"base": "Runemastered Sectioned Bracers",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 52
+},
+{
+"ten": "Idle Hands",
+"base": "Sectioned Bracers",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7729
+},
+{
+"ten": "Idol of Uldurn",
+"base": "Crimson Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3559
+},
+{
+"ten": "Igniferis",
+"base": "Crimson Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 10555
+},
+{
+"ten": "Immaculate Adherence",
+"base": "Solar Amulet",
+"gia": 0.57,
+"don_vi": "chaos",
+"dang_treo": 1107
+},
+{
+"ten": "Indigon",
+"base": "Magus Tiara",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 1374
+},
+{
+"ten": "Indigon",
+"base": "Runemastered Magus Tiara",
+"gia": 5.6,
+"don_vi": "chaos",
+"dang_treo": 34
+},
+{
+"ten": "Ingenuity",
+"base": "Utility Belt",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 17863
+},
+{
+"ten": "Innsmouth",
+"base": "Runemastered Shabby Hood",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 22
+},
+{
+"ten": "Innsmouth",
+"base": "Shabby Hood",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8415
+},
+{
+"ten": "Ironbound",
+"base": "Runeforged Warden Bow",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 92
+},
+{
+"ten": "Ironbound",
+"base": "Warden Bow",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2538
+},
+{
+"ten": "Irongrasp",
+"base": "Knight Armour",
+"gia": 4.88,
+"don_vi": "chaos",
+"dang_treo": 1746
+},
+{
+"ten": "Irongrasp",
+"base": "Runemastered Knight Armour",
+"gia": 1.83,
+"don_vi": "div",
+"dang_treo": 18
+},
+{
+"ten": "Ironride",
+"base": "Runemastered Visored Helm",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Ironride",
+"base": "Visored Helm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1050
+},
+{
+"ten": "Jarngreipr",
+"base": "Ringmail Gauntlets",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4850
+},
+{
+"ten": "Jarngreipr",
+"base": "Runemastered Ringmail Gauntlets",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "Kalandra's Touch",
+"base": "Ring",
+"gia": 67.3,
+"don_vi": "div",
+"dang_treo": 409
+},
+{
+"ten": "Kaltenhalt",
+"base": "Ridged Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7332
+},
+{
+"ten": "Kaltenhalt",
+"base": "Runemastered Ridged Buckler",
+"gia": 0.56,
+"don_vi": "chaos",
+"dang_treo": 14
+},
+{
+"ten": "Kaom's Heart",
+"base": "Conqueror Plate",
+"gia": 10.95,
+"don_vi": "chaos",
+"dang_treo": 687
+},
+{
+"ten": "Kaom's Heart",
+"base": "Runeforged Conqueror Plate",
+"gia": 1.75,
+"don_vi": "div",
+"dang_treo": 30
+},
+{
+"ten": "Kaom's Roots",
+"base": "Monument Greaves",
+"gia": 0.18,
+"don_vi": "chaos",
+"dang_treo": 1549
+},
+{
+"ten": "Kaom's Roots",
+"base": "Runemastered Monument Greaves",
+"gia": 12.74,
+"don_vi": "chaos",
+"dang_treo": 35
+},
+{
+"ten": "Keelhaul",
+"base": "Linen Belt",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 16756
+},
+{
+"ten": "Keeper of the Arc",
+"base": "Runemastered Spiritbone Crown",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 178
+},
+{
+"ten": "Keeper of the Arc",
+"base": "Spiritbone Crown",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 2545
+},
+{
+"ten": "Killjoy",
+"base": "Buckled Wraps",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 2154
+},
+{
+"ten": "Killjoy",
+"base": "Runemastered Buckled Wraps",
+"gia": 1.02,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Kitoko's Current",
+"base": "Jewelled Gloves",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6673
+},
+{
+"ten": "Kitoko's Current",
+"base": "Runemastered Jewelled Gloves",
+"gia": 0.96,
+"don_vi": "chaos",
+"dang_treo": 36
+},
+{
+"ten": "Lavianga's Spirits",
+"base": "Gargantuan Mana Flask",
+"gia": 1.34,
+"don_vi": "div",
+"dang_treo": 2181
+},
+{
+"ten": "Leer Cast",
+"base": "Hooded Mask",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5771
+},
+{
+"ten": "Leer Cast",
+"base": "Runemastered Hooded Mask",
+"gia": 1.52,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Legionstride",
+"base": "Rough Greaves",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 4793
+},
+{
+"ten": "Legionstride",
+"base": "Runemastered Rough Greaves",
+"gia": 5.1,
+"don_vi": "chaos",
+"dang_treo": 118
+},
+{
+"ten": "Leopold's Applause",
+"base": "Embroidered Gloves",
+"gia": 1.88,
+"don_vi": "chaos",
+"dang_treo": 2864
+},
+{
+"ten": "Leopold's Applause",
+"base": "Runemastered Embroidered Gloves",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 17
+},
+{
+"ten": "Levinstone",
+"base": "Topaz Ring",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 2170
+},
+{
+"ten": "Lifesprig",
+"base": "Attuned Wand",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 13838
+},
+{
+"ten": "Lightning Coil",
+"base": "Ancestral Mail",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3741
+},
+{
+"ten": "Lightning Coil",
+"base": "Runemastered Ancestral Mail",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 20
+},
+{
+"ten": "Ligurium Talisman",
+"base": "Lapis Amulet",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9586
+},
+{
+"ten": "Liminal Coil",
+"base": "Twisted Wand",
+"gia": 0.44,
+"don_vi": "chaos",
+"dang_treo": 1487
+},
+{
+"ten": "Lioneye's Glare",
+"base": "Heavy Bow",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 2101
+},
+{
+"ten": "Lochtonial Caress",
+"base": "Runemastered Tempered Mitts",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 90
+},
+{
+"ten": "Lochtonial Caress",
+"base": "Tempered Mitts",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8862
+},
+{
+"ten": "Loreweave",
+"base": "Ornate Ringmail",
+"gia": 6.71,
+"don_vi": "chaos",
+"dang_treo": 5900
+},
+{
+"ten": "Loreweave",
+"base": "Runemastered Ornate Ringmail",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 172
+},
+{
+"ten": "Luminous Pace",
+"base": "Runemastered Straw Sandals",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 21
+},
+{
+"ten": "Luminous Pace",
+"base": "Straw Sandals",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8985
+},
+{
+"ten": "Lycosidae",
+"base": "Rampart Tower Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4355
+},
+{
+"ten": "Lycosidae",
+"base": "Runemastered Rampart Tower Shield",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Mageblood",
+"base": "Utility Belt",
+"gia": 600.0,
+"don_vi": "div",
+"dang_treo": 3810
+},
+{
+"ten": "Mahuxotl's Machination",
+"base": "Omen Crest Shield",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1776
+},
+{
+"ten": "Makoto",
+"base": "Cursed Blade",
+"gia": 5.0,
+"don_vi": "div",
+"dang_treo": 468
+},
+{
+"ten": "Maligaro's Virtuosity",
+"base": "Fine Bracers",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 1954
+},
+{
+"ten": "Maligaro's Virtuosity",
+"base": "Runemastered Fine Bracers",
+"gia": 1.83,
+"don_vi": "div",
+"dang_treo": 31
+},
+{
+"ten": "Marohi Erqi",
+"base": "Totemic Greatclub",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 1529
+},
+{
+"ten": "Mask of the Sanguimancer",
+"base": "Face Mask",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 2480
+},
+{
+"ten": "Mask of the Sanguimancer",
+"base": "Runemastered Face Mask",
+"gia": 1.02,
+"don_vi": "chaos",
+"dang_treo": 13
+},
+{
+"ten": "Mask of the Stitched Demon",
+"base": "Feathered Tiara",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1340
+},
+{
+"ten": "Mask of the Stitched Demon",
+"base": "Runemastered Feathered Tiara",
+"gia": 1.91,
+"don_vi": "chaos",
+"dang_treo": 11
+},
+{
+"ten": "Mastered Domain",
+"base": "Irradiated Tablet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 14767
+},
+{
+"ten": "Matsya",
+"base": "Crescent Quarterstaff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1743
+},
+{
+"ten": "Matsya",
+"base": "Runeforged Crescent Quarterstaff",
+"gia": 0.96,
+"don_vi": "div",
+"dang_treo": 25
+},
+{
+"ten": "Megalomaniac",
+"base": "Diamond",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 24498
+},
+{
+"ten": "Meginord's Girdle",
+"base": "Rawhide Belt",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 16933
+},
+{
+"ten": "Melting Maelstrom",
+"base": "Ultimate Mana Flask",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 1372
+},
+{
+"ten": "Midnight Braid",
+"base": "Linen Belt",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9102
+},
+{
+"ten": "Mind of the Council",
+"base": "Death Mask",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 1431
+},
+{
+"ten": "Mind of the Council",
+"base": "Runemastered Death Mask",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 13
+},
+{
+"ten": "Ming's Heart",
+"base": "Amethyst Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8607
+},
+{
+"ten": "Mist Whisper",
+"base": "Makeshift Crossbow",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10343
+},
+{
+"ten": "Mist Whisper",
+"base": "Runeforged Makeshift Crossbow",
+"gia": 0.56,
+"don_vi": "chaos",
+"dang_treo": 40
+},
+{
+"ten": "Mjölner",
+"base": "Runemastered Torment Club",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 183
+},
+{
+"ten": "Mjölner",
+"base": "Torment Club",
+"gia": 1.3,
+"don_vi": "chaos",
+"dang_treo": 3382
+},
+{
+"ten": "Molten Tenet",
+"base": "Plate Belt",
+"gia": 0.12,
+"don_vi": "chaos",
+"dang_treo": 13011
+},
+{
+"ten": "Morior Invictus",
+"base": "Grand Regalia",
+"gia": 5.0,
+"don_vi": "div",
+"dang_treo": 3991
+},
+{
+"ten": "Morior Invictus",
+"base": "Runemastered Grand Regalia",
+"gia": 7.02,
+"don_vi": "div",
+"dang_treo": 67
+},
+{
+"ten": "Murkshaft",
+"base": "Toxic Quiver",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 4488
+},
+{
+"ten": "Myris Uxor",
+"base": "Covert Hood",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 2029
+},
+{
+"ten": "Myris Uxor",
+"base": "Runemastered Covert Hood",
+"gia": 6.79,
+"don_vi": "chaos",
+"dang_treo": 31
+},
+{
+"ten": "Nascent Hope",
+"base": "Thawing Charm",
+"gia": 1.99,
+"don_vi": "chaos",
+"dang_treo": 4309
+},
+{
+"ten": "Nazir's Judgement",
+"base": "Runeforged Steelpoint Quarterstaff",
+"gia": 3.93,
+"don_vi": "chaos",
+"dang_treo": 66
+},
+{
+"ten": "Nazir's Judgement",
+"base": "Steelpoint Quarterstaff",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6198
+},
+{
+"ten": "Nebuloch",
+"base": "Execratus Hammer",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2278
+},
+{
+"ten": "Necromantle",
+"base": "Bone Raiment",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Necromantle",
+"base": "Runemastered Bone Raiment",
+"gia": 0.25,
+"don_vi": "chaos",
+"dang_treo": 25
+},
+{
+"ten": "Ngamahu's Chosen",
+"base": "Ruby Charm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4215
+},
+{
+"ten": "Nightfall",
+"base": "Glacial Fortress",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 2660
+},
+{
+"ten": "Nightfall",
+"base": "Runemastered Glacial Fortress",
+"gia": 1.1,
+"don_vi": "div",
+"dang_treo": 22
+},
+{
+"ten": "Nighthowl",
+"base": "Lunar Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4016
+},
+{
+"ten": "Nightscale",
+"base": "Pauascale Gloves",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Nightscale",
+"base": "Runemastered Pauascale Gloves",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 219
+},
+{
+"ten": "Nightwalker",
+"base": "Frayed Shoes",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Nightwalker",
+"base": "Runemastered Frayed Shoes",
+"gia": 6.79,
+"don_vi": "chaos",
+"dang_treo": 37
+},
+{
+"ten": "Nocturne",
+"base": "Runemastered Wooden Buckler",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 17
+},
+{
+"ten": "Nocturne",
+"base": "Wooden Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4537
+},
+{
+"ten": "Northpaw",
+"base": "Runemastered Suede Bracers",
+"gia": 1.44,
+"don_vi": "chaos",
+"dang_treo": 57
+},
+{
+"ten": "Northpaw",
+"base": "Suede Bracers",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 3034
+},
+{
+"ten": "Oaksworn",
+"base": "Runemastered Sigil Crest Shield",
+"gia": 1.07,
+"don_vi": "chaos",
+"dang_treo": 34
+},
+{
+"ten": "Oaksworn",
+"base": "Sigil Crest Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8323
+},
+{
+"ten": "Obern's Bastion",
+"base": "Runemastered Stacked Sabatons",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 48
+},
+{
+"ten": "Obern's Bastion",
+"base": "Stacked Sabatons",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9554
+},
+{
+"ten": "Olroth's Resolve",
+"base": "Ultimate Life Flask",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 1035
+},
+{
+"ten": "Olrovasara",
+"base": "Runemastered Torment Club",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 392
+},
+{
+"ten": "Olrovasara",
+"base": "Torment Club",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3877
+},
+{
+"ten": "Opportunity",
+"base": "Ultimate Life Flask",
+"gia": 0.58,
+"don_vi": "chaos",
+"dang_treo": 8513
+},
+{
+"ten": "Original Sin",
+"base": "Amethyst Ring",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 1097
+},
+{
+"ten": "Oro's Sacrifice",
+"base": "Twilight Longsword",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 6862
+},
+{
+"ten": "Painter's Servant",
+"base": "Runemastered Torn Gloves",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 95
+},
+{
+"ten": "Painter's Servant",
+"base": "Torn Gloves",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7269
+},
+{
+"ten": "Pale Sovereign's Demand",
+"base": "Diamond",
+"gia": 39.0,
+"don_vi": "div",
+"dang_treo": 19535
+},
+{
+"ten": "Pariah's Embrace",
+"base": "Cloaked Mail",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9729
+},
+{
+"ten": "Pariah's Embrace",
+"base": "Runemastered Cloaked Mail",
+"gia": 1.27,
+"don_vi": "chaos",
+"dang_treo": 55
+},
+{
+"ten": "Penance",
+"base": "Conscripted Instrument",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 2079
+},
+{
+"ten": "Perandus Seal",
+"base": "Gold Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2009
+},
+{
+"ten": "Perfidy",
+"base": "Knight Armour",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 7628
+},
+{
+"ten": "Perfidy",
+"base": "Runemastered Knight Armour",
+"gia": 1.11,
+"don_vi": "div",
+"dang_treo": 16
+},
+{
+"ten": "Periphery",
+"base": "Heartwood Shortbow",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 3688
+},
+{
+"ten": "Pillar of the Caged God",
+"base": "Long Quarterstaff",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 3424
+},
+{
+"ten": "Pillar of the Caged God",
+"base": "Runeforged Long Quarterstaff",
+"gia": 5.0,
+"don_vi": "chaos",
+"dang_treo": 98
+},
+{
+"ten": "Pillar of the Caged God",
+"base": "Runemastered Long Quarterstaff",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 102
+},
+{
+"ten": "Plaguefinger",
+"base": "Gauze Wraps",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 4076
+},
+{
+"ten": "Plaguefinger",
+"base": "Runemastered Gauze Wraps",
+"gia": 5.86,
+"don_vi": "chaos",
+"dang_treo": 64
+},
+{
+"ten": "Pledge of Absolution",
+"base": "Burnished Gauntlets",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 2352
+},
+{
+"ten": "Pledge of Absolution",
+"base": "Runemastered Burnished Gauntlets",
+"gia": 7.13,
+"don_vi": "chaos",
+"dang_treo": 29
+},
+{
+"ten": "Polcirkeln",
+"base": "Sapphire Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 11008
+},
+{
+"ten": "Powertread",
+"base": "Hunting Shoes",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2465
+},
+{
+"ten": "Powertread",
+"base": "Runemastered Hunting Shoes",
+"gia": 11.38,
+"don_vi": "chaos",
+"dang_treo": 28
+},
+{
+"ten": "Pragmatism",
+"base": "Maji Platemail",
+"gia": 1.04,
+"don_vi": "div",
+"dang_treo": 4492
+},
+{
+"ten": "Pragmatism",
+"base": "Runemastered Explorer Armour",
+"gia": 17.0,
+"don_vi": "div",
+"dang_treo": 5
+},
+{
+"ten": "Pragmatism",
+"base": "Runemastered Maji Platemail",
+"gia": 3.32,
+"don_vi": "div",
+"dang_treo": 109
+},
+{
+"ten": "Prayers for Rain",
+"base": "Keth Raiment",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6190
+},
+{
+"ten": "Prayers for Rain",
+"base": "Runemastered Keth Raiment",
+"gia": 0.53,
+"don_vi": "chaos",
+"dang_treo": 35
+},
+{
+"ten": "Prism Guardian",
+"base": "Intricate Crest Shield",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 4639
+},
+{
+"ten": "Prism Guardian",
+"base": "Runemastered Intricate Crest Shield",
+"gia": 2.09,
+"don_vi": "div",
+"dang_treo": 62
+},
+{
+"ten": "Prism of Belief",
+"base": "Diamond",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 63257
+},
+{
+"ten": "Prized Pain",
+"base": "Iron Ring",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 2474
+},
+{
+"ten": "Quatl's Molt",
+"base": "Runemastered Serpentscale Coat",
+"gia": 1.09,
+"don_vi": "div",
+"dang_treo": 12
+},
+{
+"ten": "Quatl's Molt",
+"base": "Serpentscale Coat",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2888
+},
+{
+"ten": "Quecholli",
+"base": "Crumbling Maul",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1183
+},
+{
+"ten": "Quecholli",
+"base": "Runeforged Crumbling Maul",
+"gia": 5.1,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "Queen of the Forest",
+"base": "Runemastered Smuggler Coat",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 42
+},
+{
+"ten": "Queen of the Forest",
+"base": "Smuggler Coat",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 1811
+},
+{
+"ten": "Quill Rain",
+"base": "Runeforged Shortbow",
+"gia": 7.91,
+"don_vi": "chaos",
+"dang_treo": 59
+},
+{
+"ten": "Quill Rain",
+"base": "Shortbow",
+"gia": 0.18,
+"don_vi": "chaos",
+"dang_treo": 1802
+},
+{
+"ten": "Radiant Grief",
+"base": "Lace Hood",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9331
+},
+{
+"ten": "Radiant Grief",
+"base": "Runemastered Lace Hood",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 546
+},
+{
+"ten": "Rampart Raptor",
+"base": "Runeforged Tense Crossbow",
+"gia": 7.0,
+"don_vi": "chaos",
+"dang_treo": 289
+},
+{
+"ten": "Rampart Raptor",
+"base": "Runemastered Tense Crossbow",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 336
+},
+{
+"ten": "Rampart Raptor",
+"base": "Tense Crossbow",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 8277
+},
+{
+"ten": "Rathpith Globe",
+"base": "Runemastered Plumed Focus",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 4
+},
+{
+"ten": "Rathpith Globe",
+"base": "Sacred Focus",
+"gia": 0.98,
+"don_vi": "div",
+"dang_treo": 2477
+},
+{
+"ten": "Rearguard",
+"base": "Blunt Quiver",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7276
+},
+{
+"ten": "Redbeak",
+"base": "Runeforged Shortsword",
+"gia": 3.26,
+"don_vi": "chaos",
+"dang_treo": 46
+},
+{
+"ten": "Redbeak",
+"base": "Shortsword",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4799
+},
+{
+"ten": "Redblade Banner",
+"base": "Heraldric Tower Shield",
+"gia": 0.23,
+"don_vi": "chaos",
+"dang_treo": 4929
+},
+{
+"ten": "Redblade Banner",
+"base": "Runemastered Heraldric Tower Shield",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 44
+},
+{
+"ten": "Redemption",
+"base": "Trarthan Cannon",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 5032
+},
+{
+"ten": "Redflare Conduit",
+"base": "Anchorite Garb",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 5590
+},
+{
+"ten": "Redflare Conduit",
+"base": "Runemastered Anchorite Garb",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 81
+},
+{
+"ten": "Reins of the Lord",
+"base": "Scarlet Pendant",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6774
+},
+{
+"ten": "Revered Resin",
+"base": "Amber Amulet",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 13935
+},
+{
+"ten": "Reverie",
+"base": "Runemastered Shaman Mantle",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 108
+},
+{
+"ten": "Reverie",
+"base": "Shaman Mantle",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 5771
+},
+{
+"ten": "Riptide",
+"base": "Seaglass Spear",
+"gia": 0.07,
+"don_vi": "chaos",
+"dang_treo": 7106
+},
+{
+"ten": "Rise of the Phoenix",
+"base": "Omen Crest Shield",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4058
+},
+{
+"ten": "Rise of the Phoenix",
+"base": "Runemastered Omen Crest Shield",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 41
+},
+{
+"ten": "Rite of Passage",
+"base": "Golden Charm",
+"gia": 199.9,
+"don_vi": "div",
+"dang_treo": 356
+},
+{
+"ten": "Rondel de Ezo",
+"base": "Plated Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4069
+},
+{
+"ten": "Rondel de Ezo",
+"base": "Runemastered Plated Buckler",
+"gia": 0.3,
+"don_vi": "chaos",
+"dang_treo": 6
+},
+{
+"ten": "Rondel of Fragility",
+"base": "Lunar Amulet",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9051
+},
+{
+"ten": "Runeseeker's Call",
+"base": "Runemastered Runic Fork",
+"gia": 339.7,
+"don_vi": "div",
+"dang_treo": 55
+},
+{
+"ten": "Runeseeker's Call",
+"base": "Runic Fork",
+"gia": 345.0,
+"don_vi": "div",
+"dang_treo": 60
+},
+{
+"ten": "Ryslatha's Coil",
+"base": "Ornate Belt",
+"gia": 1.14,
+"don_vi": "chaos",
+"dang_treo": 7875
+},
+{
+"ten": "Sable Edge",
+"base": "Covetous Blade",
+"gia": 5.0,
+"don_vi": "chaos",
+"dang_treo": 6008
+},
+{
+"ten": "Sacred Flame",
+"base": "Shrine Sceptre",
+"gia": 7.0,
+"don_vi": "chaos",
+"dang_treo": 1419
+},
+{
+"ten": "Sacrosanctum",
+"base": "Corvus Mantle",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 5748
+},
+{
+"ten": "Sacrosanctum",
+"base": "Runemastered Corvus Mantle",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 83
+},
+{
+"ten": "Sadist's Mercy",
+"base": "Flanged Mace",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 7384
+},
+{
+"ten": "Saffell's Frame",
+"base": "Emblem Crest Shield",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 766
+},
+{
+"ten": "Saffell's Frame",
+"base": "Runemastered Emblem Crest Shield",
+"gia": 1.36,
+"don_vi": "chaos",
+"dang_treo": 25
+},
+{
+"ten": "Safrin's Resolve",
+"base": "Ring",
+"gia": 20.0,
+"don_vi": "div",
+"dang_treo": 67
+},
+{
+"ten": "Saitha's Spear",
+"base": "Barbed Spear",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 2739
+},
+{
+"ten": "Saitha's Spear",
+"base": "Runeforged Barbed Spear",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 26
+},
+{
+"ten": "Sands of Silk",
+"base": "Runemastered Shrouded Vest",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 43
+},
+{
+"ten": "Sands of Silk",
+"base": "Shrouded Vest",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2622
+},
+{
+"ten": "Sandstorm Visage",
+"base": "Chain Tiara",
+"gia": 4.0,
+"don_vi": "div",
+"dang_treo": 60
+},
+{
+"ten": "Sandstorm Visage",
+"base": "Runemastered Chain Tiara",
+"gia": 5.0,
+"don_vi": "div",
+"dang_treo": 4
+},
+{
+"ten": "Sanguine Diviner",
+"base": "Bone Wand",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6474
+},
+{
+"ten": "Sanguis Heroum",
+"base": "Staunching Charm",
+"gia": 0.12,
+"don_vi": "chaos",
+"dang_treo": 4975
+},
+{
+"ten": "Scold's Bridle",
+"base": "Jade Tiara",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 4122
+},
+{
+"ten": "Scold's Bridle",
+"base": "Runemastered Jade Tiara",
+"gia": 5.91,
+"don_vi": "chaos",
+"dang_treo": 102
+},
+{
+"ten": "Screamcatcher",
+"base": "Roaring Staff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 11745
+},
+{
+"ten": "Sculpted Suffering",
+"base": "Runeforged Warpick",
+"gia": 8.95,
+"don_vi": "chaos",
+"dang_treo": 102
+},
+{
+"ten": "Sculpted Suffering",
+"base": "Warpick",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 5769
+},
+{
+"ten": "Season of the Hunt",
+"base": "Overseer Tablet",
+"gia": 0.82,
+"don_vi": "chaos",
+"dang_treo": 3807
+},
+{
+"ten": "Seed of Cataclysm",
+"base": "Lazuli Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2261
+},
+{
+"ten": "Seeing Stars",
+"base": "Marching Mace",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 2375
+},
+{
+"ten": "Seeing Stars",
+"base": "Runeforged Marching Mace",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "Serle's Grit",
+"base": "Kalguuran Forgehammer",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4519
+},
+{
+"ten": "Serle's Grit",
+"base": "Runeforged Kalguuran Forgehammer",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 217
+},
+{
+"ten": "Serpent's Egg",
+"base": "Gold Amulet",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 5037
+},
+{
+"ten": "Serpent's Lesson",
+"base": "Runemastered Tonal Focus",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 11
+},
+{
+"ten": "Serpent's Lesson",
+"base": "Tonal Focus",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 700
+},
+{
+"ten": "Seske's Spoon",
+"base": "Crone Knife",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3105
+},
+{
+"ten": "Seske's Spoon",
+"base": "Runeforged Crone Knife",
+"gia": 3.9,
+"don_vi": "chaos",
+"dang_treo": 68
+},
+{
+"ten": "Seven-League Step",
+"base": "Featherweight Boots",
+"gia": 12.65,
+"don_vi": "chaos",
+"dang_treo": 937
+},
+{
+"ten": "Seven-League Step",
+"base": "Runemastered Featherweight Boots",
+"gia": 2.27,
+"don_vi": "div",
+"dang_treo": 17
+},
+{
+"ten": "Shackles of the Wretched",
+"base": "Aged Cuffs",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4449
+},
+{
+"ten": "Shackles of the Wretched",
+"base": "Runemastered Aged Cuffs",
+"gia": 0.45,
+"don_vi": "chaos",
+"dang_treo": 18
+},
+{
+"ten": "Shankgonne",
+"base": "Covered Sabatons",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6478
+},
+{
+"ten": "Shankgonne",
+"base": "Runemastered Covered Sabatons",
+"gia": 0.56,
+"don_vi": "chaos",
+"dang_treo": 6
+},
+{
+"ten": "Shattered Moon",
+"base": "Frigid Wand",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2352
+},
+{
+"ten": "Shavronne's Satchel",
+"base": "Fine Belt",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 7559
+},
+{
+"ten": "Shiversting",
+"base": "Bastard Sword",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 10154
+},
+{
+"ten": "Shiversting",
+"base": "Runeforged Bastard Sword",
+"gia": 3.0,
+"don_vi": "chaos",
+"dang_treo": 301
+},
+{
+"ten": "Shyaba",
+"base": "Runeforged Temple Maul",
+"gia": 6.3,
+"don_vi": "chaos",
+"dang_treo": 50
+},
+{
+"ten": "Shyaba",
+"base": "Temple Maul",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7560
+},
+{
+"ten": "Siegebreaker",
+"base": "Ornate Belt",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 19178
+},
+{
+"ten": "Sierran Inheritance",
+"base": "Marabout Garb",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1363
+},
+{
+"ten": "Sierran Inheritance",
+"base": "Runemastered Marabout Garb",
+"gia": 6.79,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Silks of Veneration",
+"base": "Arcane Raiment",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 2771
+},
+{
+"ten": "Silks of Veneration",
+"base": "Runemastered Arcane Raiment",
+"gia": 1.88,
+"don_vi": "div",
+"dang_treo": 14
+},
+{
+"ten": "Silverthorne",
+"base": "Runemastered Spiked Buckler",
+"gia": 1.61,
+"don_vi": "chaos",
+"dang_treo": 10
+},
+{
+"ten": "Silverthorne",
+"base": "Spiked Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6469
+},
+{
+"ten": "Sine Aequo",
+"base": "Grand Manchettes",
+"gia": 12.74,
+"don_vi": "chaos",
+"dang_treo": 2150
+},
+{
+"ten": "Sine Aequo",
+"base": "Runemastered Grand Manchettes",
+"gia": 4.0,
+"don_vi": "div",
+"dang_treo": 62
+},
+{
+"ten": "Sire of Shards",
+"base": "Chiming Staff",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6982
+},
+{
+"ten": "Skin of the Loyal",
+"base": "Garment",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 458
+},
+{
+"ten": "Skin of the Loyal",
+"base": "Runeforged Garment",
+"gia": 6.2,
+"don_vi": "div",
+"dang_treo": 4
+},
+{
+"ten": "Skysliver",
+"base": "Runeforged Winged Spear",
+"gia": 12.09,
+"don_vi": "chaos",
+"dang_treo": 37
+},
+{
+"ten": "Skysliver",
+"base": "Winged Spear",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3000
+},
+{
+"ten": "Slivertongue",
+"base": "Runeforged Zealot Bow",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 83
+},
+{
+"ten": "Slivertongue",
+"base": "Zealot Bow",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 12130
+},
+{
+"ten": "Snakebite",
+"base": "Runemastered Spined Bracers",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 14
+},
+{
+"ten": "Snakebite",
+"base": "Spined Bracers",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 4009
+},
+{
+"ten": "Snakepit",
+"base": "Pearl Ring",
+"gia": 0.95,
+"don_vi": "chaos",
+"dang_treo": 3148
+},
+{
+"ten": "Solerai's Radiance",
+"base": "Plate Belt",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 12709
+},
+{
+"ten": "Solus Ipse",
+"base": "Grand Visage",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 678
+},
+{
+"ten": "Solus Ipse",
+"base": "Runemastered Grand Visage",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 12
+},
+{
+"ten": "Sorrowshroud",
+"base": "Ascetic Garb",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 5290
+},
+{
+"ten": "Sorrowshroud",
+"base": "Runemastered Ascetic Garb",
+"gia": 5.86,
+"don_vi": "chaos",
+"dang_treo": 58
+},
+{
+"ten": "Soul Mantle",
+"base": "Runemastered Sacrificial Mantle",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 55
+},
+{
+"ten": "Soul Mantle",
+"base": "Sacrificial Mantle",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5146
+},
+{
+"ten": "Soul Tether",
+"base": "Long Belt",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7981
+},
+{
+"ten": "Spinehail",
+"base": "Penetrating Quiver",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2245
+},
+{
+"ten": "Spire of Ire",
+"base": "Helix Spear",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 1500
+},
+{
+"ten": "Spiteful Floret",
+"base": "Nettle Talisman",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6133
+},
+{
+"ten": "Spiteful Floret",
+"base": "Runeforged Nettle Talisman",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 42
+},
+{
+"ten": "Spiteful Floret",
+"base": "Runemastered Nettle Talisman",
+"gia": 8.6,
+"don_vi": "chaos",
+"dang_treo": 27
+},
+{
+"ten": "Splinter of Lorrata",
+"base": "Hardwood Spear",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 422
+},
+{
+"ten": "Splinter of Lorrata",
+"base": "Runeforged Hardwood Spear",
+"gia": 1.48,
+"don_vi": "div",
+"dang_treo": 12
+},
+{
+"ten": "Splinterheart",
+"base": "Recurve Bow",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 9794
+},
+{
+"ten": "Splinterheart",
+"base": "Runeforged Recurve Bow",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 188
+},
+{
+"ten": "Stalwart Ode",
+"base": "Laminate Buckler",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4632
+},
+{
+"ten": "Stalwart Ode",
+"base": "Runemastered Laminate Buckler",
+"gia": 2.09,
+"don_vi": "chaos",
+"dang_treo": 28
+},
+{
+"ten": "Starkonja's Head",
+"base": "Leatherbound Hood",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3507
+},
+{
+"ten": "Starkonja's Head",
+"base": "Runemastered Leatherbound Hood",
+"gia": 12.74,
+"don_vi": "chaos",
+"dang_treo": 41
+},
+{
+"ten": "Stone of Lazhwar",
+"base": "Lapis Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8886
+},
+{
+"ten": "Strugglescream",
+"base": "Stellar Amulet",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 241
+},
+{
+"ten": "Sunsplinter",
+"base": "Array Buckler",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 3232
+},
+{
+"ten": "Sunsplinter",
+"base": "Runemastered Array Buckler",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 30
+},
+{
+"ten": "Surefooted Sigil",
+"base": "Jade Amulet",
+"gia": 0.72,
+"don_vi": "chaos",
+"dang_treo": 9065
+},
+{
+"ten": "Surge of the Tide",
+"base": "Lumbering Talisman",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7276
+},
+{
+"ten": "Svalinn",
+"base": "Crucible Tower Shield",
+"gia": 2.2,
+"don_vi": "div",
+"dang_treo": 2192
+},
+{
+"ten": "Svalinn",
+"base": "Runemastered Crucible Tower Shield",
+"gia": 5.0,
+"don_vi": "div",
+"dang_treo": 562
+},
+{
+"ten": "Sylvan's Effigy",
+"base": "Stoic Sceptre",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 8050
+},
+{
+"ten": "Tabula Rasa",
+"base": "Garment",
+"gia": 5.1,
+"don_vi": "chaos",
+"dang_treo": 445
+},
+{
+"ten": "Tabula Rasa",
+"base": "Runeforged Garment",
+"gia": 9.1,
+"don_vi": "div",
+"dang_treo": 22
+},
+{
+"ten": "Tangletongue",
+"base": "Forked Spear",
+"gia": 0.02,
+"don_vi": "chaos",
+"dang_treo": 8840
+},
+{
+"ten": "Tangletongue",
+"base": "Runeforged Forked Spear",
+"gia": 5.9,
+"don_vi": "chaos",
+"dang_treo": 57
+},
+{
+"ten": "Taryn's Shiver",
+"base": "Gelid Staff",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 911
+},
+{
+"ten": "Temporalis",
+"base": "Runemastered Silk Robe",
+"gia": 4800.0,
+"don_vi": "div",
+"dang_treo": 8
+},
+{
+"ten": "Temporalis",
+"base": "Silk Robe",
+"gia": 6448.0,
+"don_vi": "div",
+"dang_treo": 64
+},
+{
+"ten": "Tetzlapokal's Desire",
+"base": "Runemastered Votive Raiment",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 24
+},
+{
+"ten": "Tetzlapokal's Desire",
+"base": "Votive Raiment",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1605
+},
+{
+"ten": "The Adorned",
+"base": "Diamond",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 1389
+},
+{
+"ten": "The Anvil",
+"base": "Bloodstone Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 1941
+},
+{
+"ten": "The Auspex",
+"base": "Exquisite Vest",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1919
+},
+{
+"ten": "The Auspex",
+"base": "Runemastered Exquisite Vest",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 11
+},
+{
+"ten": "The Barrow Dweller",
+"base": "Rogue Armour",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8249
+},
+{
+"ten": "The Barrow Dweller",
+"base": "Runemastered Rogue Armour",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 36
+},
+{
+"ten": "The Biting Gale",
+"base": "Full Plate",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7051
+},
+{
+"ten": "The Biting Gale",
+"base": "Runemastered Full Plate",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 31
+},
+{
+"ten": "The Black Cat",
+"base": "Grounding Charm",
+"gia": 0.27,
+"don_vi": "chaos",
+"dang_treo": 1725
+},
+{
+"ten": "The Black Doubt",
+"base": "Hexer's Robe",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6310
+},
+{
+"ten": "The Black Doubt",
+"base": "Runemastered Hexer's Robe",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 30
+},
+{
+"ten": "The Black Insignia",
+"base": "Corsair Cap",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1736
+},
+{
+"ten": "The Black Insignia",
+"base": "Runemastered Corsair Cap",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "The Blood Thorn",
+"base": "Runeforged Wrapped Quarterstaff",
+"gia": 2.09,
+"don_vi": "chaos",
+"dang_treo": 35
+},
+{
+"ten": "The Blood Thorn",
+"base": "Wrapped Quarterstaff",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8344
+},
+{
+"ten": "The Brass Dome",
+"base": "Champion Cuirass",
+"gia": 0.15,
+"don_vi": "chaos",
+"dang_treo": 6365
+},
+{
+"ten": "The Brass Dome",
+"base": "Runeforged Champion Cuirass",
+"gia": 12.48,
+"don_vi": "chaos",
+"dang_treo": 70
+},
+{
+"ten": "The Bringer of Rain",
+"base": "Decorated Helm",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 2765
+},
+{
+"ten": "The Bringer of Rain",
+"base": "Runemastered Decorated Helm",
+"gia": 1.82,
+"don_vi": "div",
+"dang_treo": 71
+},
+{
+"ten": "The Burden of Leadership",
+"base": "Tapestry Relic",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 599
+},
+{
+"ten": "The Burden of Shadows",
+"base": "Chiming Staff",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 1401
+},
+{
+"ten": "The Burrower",
+"base": "Topaz Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4061
+},
+{
+"ten": "The Celestial Brace",
+"base": "Destroyer Mitts",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 978
+},
+{
+"ten": "The Celestial Brace",
+"base": "Runemastered Destroyer Mitts",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 7
+},
+{
+"ten": "The Changing Seasons",
+"base": "Seal Relic",
+"gia": 0.12,
+"don_vi": "chaos",
+"dang_treo": 168
+},
+{
+"ten": "The Coming Calamity",
+"base": "Heroic Armour",
+"gia": 0.07,
+"don_vi": "chaos",
+"dang_treo": 7875
+},
+{
+"ten": "The Coming Calamity",
+"base": "Runemastered Heroic Armour",
+"gia": 0.99,
+"don_vi": "div",
+"dang_treo": 131
+},
+{
+"ten": "The Covenant",
+"base": "Altar Robe",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1183
+},
+{
+"ten": "The Covenant",
+"base": "Runemastered Altar Robe",
+"gia": 0.97,
+"don_vi": "div",
+"dang_treo": 8
+},
+{
+"ten": "The Dark Defiler",
+"base": "Rattling Sceptre",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7788
+},
+{
+"ten": "The Desperate Alliance",
+"base": "Vase Relic",
+"gia": 3.0,
+"don_vi": "div",
+"dang_treo": 937
+},
+{
+"ten": "The Devouring Diadem",
+"base": "Runemastered Wicker Tiara",
+"gia": 0.38,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "The Devouring Diadem",
+"base": "Wicker Tiara",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6692
+},
+{
+"ten": "The Empty Roar",
+"base": "Cultist Greathammer",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5010
+},
+{
+"ten": "The Empty Roar",
+"base": "Runeforged Cultist Greathammer",
+"gia": 2.7,
+"don_vi": "chaos",
+"dang_treo": 48
+},
+{
+"ten": "The Eternal Spark",
+"base": "Crystal Focus",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4187
+},
+{
+"ten": "The Eternal Spark",
+"base": "Runemastered Crystal Focus",
+"gia": 0.94,
+"don_vi": "chaos",
+"dang_treo": 21
+},
+{
+"ten": "The Everlasting Gaze",
+"base": "Azure Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 20905
+},
+{
+"ten": "The Fall of the Axe",
+"base": "Silver Charm",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 2065
+},
+{
+"ten": "The Fallen Formation",
+"base": "Lamellar Mail",
+"gia": 33.2,
+"don_vi": "div",
+"dang_treo": 1699
+},
+{
+"ten": "The Fallen Formation",
+"base": "Runemastered Lamellar Mail",
+"gia": 42.9,
+"don_vi": "div",
+"dang_treo": 20
+},
+{
+"ten": "The Flame of Hope",
+"base": "Tribal Bow",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 8205
+},
+{
+"ten": "The Flesh Poppet",
+"base": "Runeforged Vicious Talisman",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 9
+},
+{
+"ten": "The Flesh Poppet",
+"base": "Vicious Talisman",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2403
+},
+{
+"ten": "The Gnashing Sash",
+"base": "Wide Belt",
+"gia": 177.8,
+"don_vi": "div",
+"dang_treo": 15
+},
+{
+"ten": "The Grand Project",
+"base": "Irradiated Tablet",
+"gia": 7.25,
+"don_vi": "div",
+"dang_treo": 3227
+},
+{
+"ten": "The Hallowed Monarch",
+"base": "Lavish Crown",
+"gia": 1.52,
+"don_vi": "div",
+"dang_treo": 2901
+},
+{
+"ten": "The Hallowed Monarch",
+"base": "Runemastered Lavish Crown",
+"gia": 4.0,
+"don_vi": "div",
+"dang_treo": 36
+},
+{
+"ten": "The Hammer of Faith",
+"base": "Giant Maul",
+"gia": 6.0,
+"don_vi": "chaos",
+"dang_treo": 3296
+},
+{
+"ten": "The Hollow Mask",
+"base": "Hewn Mask",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5891
+},
+{
+"ten": "The Hollow Mask",
+"base": "Runemastered Hewn Mask",
+"gia": 6.79,
+"don_vi": "chaos",
+"dang_treo": 49
+},
+{
+"ten": "The Honoured Dead",
+"base": "Closed Helm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7269
+},
+{
+"ten": "The Honoured Dead",
+"base": "Runemastered Closed Helm",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 14
+},
+{
+"ten": "The Infinite Pursuit",
+"base": "Bronze Greaves",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7675
+},
+{
+"ten": "The Infinite Pursuit",
+"base": "Runemastered Bronze Greaves",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "The Knight-errant",
+"base": "Mail Sabatons",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5433
+},
+{
+"ten": "The Knight-errant",
+"base": "Runemastered Mail Sabatons",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 27
+},
+{
+"ten": "The Last Flame",
+"base": "Incense Relic",
+"gia": 4000.0,
+"don_vi": "div",
+"dang_treo": 37
+},
+{
+"ten": "The Last Lament",
+"base": "Desolate Crossbow",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 3110
+},
+{
+"ten": "The Lethal Draw",
+"base": "Sacral Quiver",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2483
+},
+{
+"ten": "The Leviathan",
+"base": "Chieftain Cuirass",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2218
+},
+{
+"ten": "The Leviathan",
+"base": "Runemastered Chieftain Cuirass",
+"gia": 7.73,
+"don_vi": "chaos",
+"dang_treo": 12
+},
+{
+"ten": "The Master's Reach",
+"base": "Tethering Bands",
+"gia": 40.0,
+"don_vi": "div",
+"dang_treo": 341
+},
+{
+"ten": "The Mutable Star",
+"base": "Cleric Vestments",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 3293
+},
+{
+"ten": "The Mutable Star",
+"base": "Runemastered Cleric Vestments",
+"gia": 3.13,
+"don_vi": "chaos",
+"dang_treo": 10
+},
+{
+"ten": "The Ordained",
+"base": "Grand Spear",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 2770
+},
+{
+"ten": "The Pandemonius",
+"base": "Lapis Amulet",
+"gia": 0.22,
+"don_vi": "chaos",
+"dang_treo": 4003
+},
+{
+"ten": "The Peacemaker's Draught",
+"base": "Amphora Relic",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 852
+},
+{
+"ten": "The Prisoner's Manacles",
+"base": "Kalguuran Cuffs",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6770
+},
+{
+"ten": "The Prisoner's Manacles",
+"base": "Runemastered Verisium Cuffs",
+"gia": 0.91,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "The Rat Cage",
+"base": "Runemastered Scout's Vest",
+"gia": 0.31,
+"don_vi": "chaos",
+"dang_treo": 25
+},
+{
+"ten": "The Rat Cage",
+"base": "Scout's Vest",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5570
+},
+{
+"ten": "The Raven's Flock",
+"base": "Perching Staff",
+"gia": 0.73,
+"don_vi": "chaos",
+"dang_treo": 2290
+},
+{
+"ten": "The Sands of Time",
+"base": "Chronal Sceptre",
+"gia": 0.33,
+"don_vi": "chaos",
+"dang_treo": 782
+},
+{
+"ten": "The Searing Touch",
+"base": "Pyrophyte Staff",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 6661
+},
+{
+"ten": "The Sentry",
+"base": "Gothic Quarterstaff",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 8798
+},
+{
+"ten": "The Sentry",
+"base": "Runeforged Gothic Quarterstaff",
+"gia": 1.0,
+"don_vi": "chaos",
+"dang_treo": 61
+},
+{
+"ten": "The Sentry",
+"base": "Runemastered Gothic Quarterstaff",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 30
+},
+{
+"ten": "The Smiling Knight",
+"base": "Cowled Helm",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5785
+},
+{
+"ten": "The Smiling Knight",
+"base": "Runemastered Cowled Helm",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 32
+},
+{
+"ten": "The Sunken Vessel",
+"base": "Knight Armour",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "The Sunken Vessel",
+"base": "Runemastered Knight Armour",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 94
+},
+{
+"ten": "The Surrender",
+"base": "Runemastered Vaal Tower Shield",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 12
+},
+{
+"ten": "The Surrender",
+"base": "Vaal Tower Shield",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 3158
+},
+{
+"ten": "The Taming",
+"base": "Prismatic Ring",
+"gia": 2.62,
+"don_vi": "div",
+"dang_treo": 2059
+},
+{
+"ten": "The Thaumic Draw",
+"base": "Volant Quiver",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 6189
+},
+{
+"ten": "The Three Dragons",
+"base": "Runemastered Solid Mask",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 29
+},
+{
+"ten": "The Three Dragons",
+"base": "Solid Mask",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6517
+},
+{
+"ten": "The Unborn Lich",
+"base": "Ravenous Staff",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 48566
+},
+{
+"ten": "The Unleashed",
+"base": "Revered Vestments",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 694
+},
+{
+"ten": "The Unleashed",
+"base": "Runemastered Revered Vestments",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 101
+},
+{
+"ten": "The Vertex",
+"base": "Runemastered Tribal Mask",
+"gia": 10.0,
+"don_vi": "div",
+"dang_treo": 31
+},
+{
+"ten": "The Vertex",
+"base": "Tribal Mask",
+"gia": 6.83,
+"don_vi": "div",
+"dang_treo": 2251
+},
+{
+"ten": "The Vile Knight",
+"base": "Runemastered Shielded Helm",
+"gia": 0.83,
+"don_vi": "chaos",
+"dang_treo": 15
+},
+{
+"ten": "The Vile Knight",
+"base": "Shielded Helm",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 5889
+},
+{
+"ten": "The Wanderer",
+"base": "Leather Vest",
+"gia": 5.92,
+"don_vi": "div",
+"dang_treo": 1835
+},
+{
+"ten": "The Wanderer",
+"base": "Runemastered Leather Vest",
+"gia": 8.0,
+"don_vi": "div",
+"dang_treo": 16
+},
+{
+"ten": "The Watcher in the Dark",
+"base": "Rotwood Oar",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 6732
+},
+{
+"ten": "The Whispering Ice",
+"base": "Permafrost Staff",
+"gia": 0.51,
+"don_vi": "chaos",
+"dang_treo": 2785
+},
+{
+"ten": "The Wicked Quill",
+"base": "Withered Wand",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9999
+},
+{
+"ten": "Thief's Torment",
+"base": "Emerald Ring",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 1897
+},
+{
+"ten": "Threaded Light",
+"base": "Runemastered Woven Focus",
+"gia": 4.25,
+"don_vi": "chaos",
+"dang_treo": 23
+},
+{
+"ten": "Threaded Light",
+"base": "Woven Focus",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5606
+},
+{
+"ten": "Thrillsteel",
+"base": "Runemastered Spired Greathelm",
+"gia": 5.26,
+"don_vi": "chaos",
+"dang_treo": 12
+},
+{
+"ten": "Thrillsteel",
+"base": "Spired Greathelm",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 1921
+},
+{
+"ten": "Thunderfist",
+"base": "Runemastered Utility Wraps",
+"gia": 1.54,
+"don_vi": "div",
+"dang_treo": 13
+},
+{
+"ten": "Thunderfist",
+"base": "Utility Wraps",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 4158
+},
+{
+"ten": "Thunderstep",
+"base": "Runemastered Studded Boots",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 221
+},
+{
+"ten": "Thunderstep",
+"base": "Studded Boots",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 9283
+},
+{
+"ten": "Tidebreaker",
+"base": "Pointed Maul",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 4910
+},
+{
+"ten": "Tidebreaker",
+"base": "Runeforged Pointed Maul",
+"gia": 1.48,
+"don_vi": "div",
+"dang_treo": 347
+},
+{
+"ten": "Titanrot Cataphract",
+"base": "Maraketh Cuirass",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9964
+},
+{
+"ten": "Titanrot Cataphract",
+"base": "Runemastered Maraketh Cuirass",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 175
+},
+{
+"ten": "Torchoak Step",
+"base": "Reefsteel Greaves",
+"gia": 0.02,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Torchoak Step",
+"base": "Runemastered Reefsteel Greaves",
+"gia": 0.92,
+"don_vi": "chaos",
+"dang_treo": 49
+},
+{
+"ten": "Trampletoe",
+"base": "Runemastered Trimmed Greaves",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 25
+},
+{
+"ten": "Trampletoe",
+"base": "Trimmed Greaves",
+"gia": 1.35,
+"don_vi": "chaos",
+"dang_treo": 1986
+},
+{
+"ten": "Treefingers",
+"base": "Riveted Mitts",
+"gia": 1.7,
+"don_vi": "chaos",
+"dang_treo": 4255
+},
+{
+"ten": "Treefingers",
+"base": "Runemastered Riveted Mitts",
+"gia": 10.11,
+"don_vi": "chaos",
+"dang_treo": 67
+},
+{
+"ten": "Trenchtimbre",
+"base": "Runeforged Spiked Club",
+"gia": 7.94,
+"don_vi": "chaos",
+"dang_treo": 88
+},
+{
+"ten": "Trenchtimbre",
+"base": "Spiked Club",
+"gia": 0.22,
+"don_vi": "chaos",
+"dang_treo": 2618
+},
+{
+"ten": "Trephina",
+"base": "Forge Maul",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4883
+},
+{
+"ten": "Trephina",
+"base": "Runeforged Forge Maul",
+"gia": 2.5,
+"don_vi": "chaos",
+"dang_treo": 36
+},
+{
+"ten": "Twisted Empyrean",
+"base": "Aberrant Sledge",
+"gia": 6.0,
+"don_vi": "div",
+"dang_treo": 656
+},
+{
+"ten": "Twisted Empyrean",
+"base": "Runemastered Aberrant Sledge",
+"gia": 6.0,
+"don_vi": "div",
+"dang_treo": 197
+},
+{
+"ten": "Tyranny's Grip",
+"base": "Ironhead Spear",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 12045
+},
+{
+"ten": "Tyranny's Grip",
+"base": "Runeforged Ironhead Spear",
+"gia": 1.85,
+"don_vi": "chaos",
+"dang_treo": 244
+},
+{
+"ten": "Tyranny's Grip",
+"base": "Runemastered Ironhead Spear",
+"gia": 4.0,
+"don_vi": "chaos",
+"dang_treo": 763
+},
+{
+"ten": "Uhtred's Chalice",
+"base": "Transcendent Mana Flask",
+"gia": 7.0,
+"don_vi": "chaos",
+"dang_treo": 3568
+},
+{
+"ten": "Umbilicus Immortalis",
+"base": "Rawhide Belt",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 7630
+},
+{
+"ten": "Undying Hate",
+"base": "Timeless Jewel",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 7662
+},
+{
+"ten": "Unforeseen Consequences",
+"base": "Abyss Tablet",
+"gia": 1.54,
+"don_vi": "div",
+"dang_treo": 2709
+},
+{
+"ten": "Ungil's Harmony",
+"base": "Azure Amulet",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 9357
+},
+{
+"ten": "Valako's Roar",
+"base": "Topaz Charm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9459
+},
+{
+"ten": "Valako's Vice",
+"base": "Plate Gauntlets",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 8400
+},
+{
+"ten": "Valako's Vice",
+"base": "Runemastered Plate Gauntlets",
+"gia": 2.48,
+"don_vi": "chaos",
+"dang_treo": 50
+},
+{
+"ten": "Veil of the Night",
+"base": "Martyr Crown",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 422
+},
+{
+"ten": "Veil of the Night",
+"base": "Runemastered Martyr Crown",
+"gia": 6.19,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Veilpiercer",
+"base": "Amethyst Ring",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 3158
+},
+{
+"ten": "Venopuncture",
+"base": "Iron Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5423
+},
+{
+"ten": "Ventor's Gamble",
+"base": "Gold Ring",
+"gia": 0.11,
+"don_vi": "chaos",
+"dang_treo": 94607
+},
+{
+"ten": "Vestige of Darkness",
+"base": "Runemastered Tenebrous Crown",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 64
+},
+{
+"ten": "Vestige of Darkness",
+"base": "Tenebrous Crown",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 6011
+},
+{
+"ten": "Vigilant View",
+"base": "Emerald Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2060
+},
+{
+"ten": "Vile Communion",
+"base": "Lapis Amulet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 1118
+},
+{
+"ten": "Viper's Pledge",
+"base": "Bloodletting Dagger",
+"gia": 0.18,
+"don_vi": "chaos",
+"dang_treo": 6688
+},
+{
+"ten": "Viper's Pledge",
+"base": "Runeforged Bloodletting Dagger",
+"gia": 0.96,
+"don_vi": "div",
+"dang_treo": 61
+},
+{
+"ten": "Vis Mortis",
+"base": "Runemastered Scholar's Raiment",
+"gia": 12.74,
+"don_vi": "chaos",
+"dang_treo": 22
+},
+{
+"ten": "Vis Mortis",
+"base": "Scholar's Raiment",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1375
+},
+{
+"ten": "Visage of Ayah",
+"base": "Beaded Circlet",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 7273
+},
+{
+"ten": "Visage of Ayah",
+"base": "Runemastered Beaded Circlet",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 33
+},
+{
+"ten": "Visions of Paradise",
+"base": "Irradiated Tablet",
+"gia": 2.86,
+"don_vi": "div",
+"dang_treo": 1755
+},
+{
+"ten": "Voices",
+"base": "Sapphire",
+"gia": 737.0,
+"don_vi": "div",
+"dang_treo": 77
+},
+{
+"ten": "Voll's Protector",
+"base": "Plated Vestments",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 1494
+},
+{
+"ten": "Voll's Protector",
+"base": "Runemastered Ironclad Vestments",
+"gia": 5.95,
+"don_vi": "chaos",
+"dang_treo": 19
+},
+{
+"ten": "Voltaxic Rift",
+"base": "Fanatic Bow",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 2834
+},
+{
+"ten": "Vow of Naoma",
+"base": "Runemastered Wayfarer Jacket",
+"gia": 2.29,
+"don_vi": "chaos",
+"dang_treo": 38
+},
+{
+"ten": "Vow of Naoma",
+"base": "Wayfarer Jacket",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6482
+},
+{
+"ten": "Waistgate",
+"base": "Heavy Belt",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 9988
+},
+{
+"ten": "Waistgate",
+"base": "Runemastered Heavy Belt",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 98
+},
+{
+"ten": "Wake of Destruction",
+"base": "Runemastered Secured Leggings",
+"gia": 11.8,
+"don_vi": "chaos",
+"dang_treo": 52
+},
+{
+"ten": "Wake of Destruction",
+"base": "Secured Leggings",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 7677
+},
+{
+"ten": "Wandering Reliquary",
+"base": "Runemastered Steel Plate",
+"gia": 1.13,
+"don_vi": "chaos",
+"dang_treo": 31
+},
+{
+"ten": "Wandering Reliquary",
+"base": "Steel Plate",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 6285
+},
+{
+"ten": "Wanderlust",
+"base": "Runemastered Wrapped Sandals",
+"gia": 1.28,
+"don_vi": "chaos",
+"dang_treo": 52
+},
+{
+"ten": "Wanderlust",
+"base": "Wrapped Sandals",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 4508
+},
+{
+"ten": "Waveshaper",
+"base": "Runemastered Tideseer Mantle",
+"gia": 2.55,
+"don_vi": "chaos",
+"dang_treo": 87
+},
+{
+"ten": "Waveshaper",
+"base": "Tideseer Mantle",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 10000
+},
+{
+"ten": "Whisper of the Brotherhood",
+"base": "Sapphire Ring",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 5616
+},
+{
+"ten": "Widow's Reign",
+"base": "Knight Armour",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 2240
+},
+{
+"ten": "Widow's Reign",
+"base": "Runemastered Knight Armour",
+"gia": 1.44,
+"don_vi": "chaos",
+"dang_treo": 28
+},
+{
+"ten": "Widowhail",
+"base": "Crude Bow",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 18566
+},
+{
+"ten": "Widowhail",
+"base": "Runeforged Crude Bow",
+"gia": 4.6,
+"don_vi": "chaos",
+"dang_treo": 47
+},
+{
+"ten": "Window to Paradise",
+"base": "Barricade Tower Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4790
+},
+{
+"ten": "Window to Paradise",
+"base": "Runemastered Barricade Tower Shield",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 31
+},
+{
+"ten": "Windripper",
+"base": "Greatbow",
+"gia": 0.59,
+"don_vi": "chaos",
+"dang_treo": 6166
+},
+{
+"ten": "Windscream",
+"base": "Feathered Sandals",
+"gia": 0.19,
+"don_vi": "chaos",
+"dang_treo": 6006
+},
+{
+"ten": "Windscream",
+"base": "Runemastered Feathered Sandals",
+"gia": 6.71,
+"don_vi": "chaos",
+"dang_treo": 53
+},
+{
+"ten": "Wings of Caelyn",
+"base": "Runemastered Rusted Greathelm",
+"gia": 0.37,
+"don_vi": "chaos",
+"dang_treo": 29
+},
+{
+"ten": "Wings of Caelyn",
+"base": "Rusted Greathelm",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2205
+},
+{
+"ten": "Winter's Bite",
+"base": "Glass Shank",
+"gia": 1.08,
+"don_vi": "chaos",
+"dang_treo": 5468
+},
+{
+"ten": "Winter's Bite",
+"base": "Runeforged Glass Shank",
+"gia": 2.0,
+"don_vi": "div",
+"dang_treo": 54
+},
+{
+"ten": "Wondertrap",
+"base": "Runemastered Silk Slippers",
+"gia": 3.4,
+"don_vi": "chaos",
+"dang_treo": 47
+},
+{
+"ten": "Wondertrap",
+"base": "Silk Slippers",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 6736
+},
+{
+"ten": "Wraeclast Besieged",
+"base": "Breach Tablet",
+"gia": 0.08,
+"don_vi": "chaos",
+"dang_treo": 15796
+},
+{
+"ten": "Wulfsbane",
+"base": "Painted Tower Shield",
+"gia": 0.01,
+"don_vi": "chaos",
+"dang_treo": 4263
+},
+{
+"ten": "Wulfsbane",
+"base": "Runemastered Painted Tower Shield",
+"gia": 0.85,
+"don_vi": "chaos",
+"dang_treo": 18
+},
+{
+"ten": "Xoph's Blood",
+"base": "Amber Amulet",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 7398
+},
+{
+"ten": "Yoke of Suffering",
+"base": "Bloodstone Amulet",
+"gia": 2.0,
+"don_vi": "chaos",
+"dang_treo": 12260
+},
+{
+"ten": "Yriel's Fostering",
+"base": "Runemastered Strider Vest",
+"gia": 8.49,
+"don_vi": "chaos",
+"dang_treo": 11
+},
+{
+"ten": "Yriel's Fostering",
+"base": "Strider Vest",
+"gia": 0.04,
+"don_vi": "chaos",
+"dang_treo": 2773
+},
+{
+"ten": "Zaida's Longevity",
+"base": "Ring",
+"gia": 10.0,
+"don_vi": "chaos",
+"dang_treo": 202
+},
+{
+"ten": "Zalatl's Ire",
+"base": "Condemned Talisman",
+"gia": 0.67,
+"don_vi": "chaos",
+"dang_treo": 5114
+},
+{
+"ten": "Zerphi's Genesis",
+"base": "Heavy Belt",
+"gia": 0.03,
+"don_vi": "chaos",
+"dang_treo": 3519
+},
+{
+"ten": "Zerphi's Serape",
+"base": "Reckoner Jacket",
+"gia": 0.75,
+"don_vi": "chaos",
+"dang_treo": 3369
+},
+{
+"ten": "Zerphi's Serape",
+"base": "Runemastered Reckoner Jacket",
+"gia": 1.0,
+"don_vi": "div",
+"dang_treo": 21
+}
+],
+"tablet": {
+"Abyss": {
+"Normal": 4.1,
+"Magic": 3.3,
+"Rare": 2.0
+},
+"Ritual": {
+"Normal": 4.1,
+"Magic": 2.0,
+"Rare": 1.0
+},
+"Irradiated": {
+"Normal": 2.0,
+"Magic": 0.8,
+"Rare": 0.4
+},
+"Delirium": {
+"Magic": 1.9,
+"Normal": 1.4,
+"Rare": 1.0
+},
+"Breach": {
+"Normal": 1.6,
+"Magic": 1.0,
+"Rare": 0.4
+},
+"Expedition": {
+"Normal": 1.4,
+"Magic": 0.4,
+"Rare": 0.0
+},
+"Temple": {
+"Normal": 0.7,
+"Magic": 0.3,
+"Rare": 0.2
+},
+"Overseer": {
+"Rare": 0.4,
+"Magic": 0.4
+}
+}
+}
