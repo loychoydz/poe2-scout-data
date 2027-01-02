@@ -1,5 +1,5 @@
 {
-"ngay": "2027-01-01",
+"ngay": "2027-01-02",
 "league": "Conquerors of Wraeclast",
 "nguon": "poe.ninja",
 "bang_gia": {
@@ -59,9 +59,9 @@
 {
 "ten": "Against the Darkness",
 "base": "Time-Lost Diamond",
-"gia": 3.98,
+"gia": 5.0,
 "don_vi": "div",
-"dang_treo": 3098
+"dang_treo": 2547
 },
 {
 "ten": "Agnar",
@@ -150,9 +150,9 @@
 {
 "ten": "Anoint in Blood",
 "base": "Irradiated Tablet",
-"gia": 4.0,
+"gia": 3.0,
 "don_vi": "div",
-"dang_treo": 510
+"dang_treo": 992
 },
 {
 "ten": "Apep's Supremacy",
@@ -913,9 +913,9 @@
 {
 "ten": "Clear Skies",
 "base": "Delirium Tablet",
-"gia": 0.2,
+"gia": 0.22,
 "don_vi": "chaos",
-"dang_treo": 10084
+"dang_treo": 9913
 },
 {
 "ten": "Cloak of Defiance",
@@ -983,9 +983,9 @@
 {
 "ten": "Controlled Metamorphosis",
 "base": "Diamond",
-"gia": 1.0,
+"gia": 1.06,
 "don_vi": "div",
-"dang_treo": 2909
+"dang_treo": 2863
 },
 {
 "ten": "Cornathaum",
@@ -1151,9 +1151,9 @@
 {
 "ten": "Cruel Hegemony",
 "base": "Overseer Tablet",
-"gia": 0.12,
+"gia": 1.0,
 "don_vi": "chaos",
-"dang_treo": 5179
+"dang_treo": 3704
 },
 {
 "ten": "Cursecarver",
@@ -1839,7 +1839,7 @@
 "base": "Diamond",
 "gia": 5.0,
 "don_vi": "chaos",
-"dang_treo": 5354
+"dang_treo": 5599
 },
 {
 "ten": "Font of Power",
@@ -1893,16 +1893,16 @@
 {
 "ten": "Freedom of Faith",
 "base": "Ritual Tablet",
-"gia": 3.0,
+"gia": 5.0,
 "don_vi": "chaos",
-"dang_treo": 17466
+"dang_treo": 14414
 },
 {
 "ten": "From Nothing",
 "base": "Diamond",
-"gia": 0.74,
+"gia": 0.75,
 "don_vi": "chaos",
-"dang_treo": 11923
+"dang_treo": 14173
 },
 {
 "ten": "Frostbreath",
@@ -2075,23 +2075,23 @@
 {
 "ten": "Grand Spectrum",
 "base": "Emerald",
-"gia": 6.98,
+"gia": 9.49,
 "don_vi": "div",
-"dang_treo": 111
+"dang_treo": 28
 },
 {
 "ten": "Grand Spectrum",
 "base": "Ruby",
-"gia": 41.9,
+"gia": 26.0,
 "don_vi": "div",
-"dang_treo": 75
+"dang_treo": 173
 },
 {
 "ten": "Grand Spectrum",
 "base": "Sapphire",
-"gia": 25.0,
+"gia": 17.0,
 "don_vi": "div",
-"dang_treo": 54
+"dang_treo": 147
 },
 {
 "ten": "Grasp of Undeath",
@@ -2243,7 +2243,7 @@
 {
 "ten": "Heart of the Well",
 "base": "Diamond",
-"gia": 3.0,
+"gia": 4.0,
 "don_vi": "chaos",
 "dang_treo": 100000
 },
@@ -2271,9 +2271,9 @@
 {
 "ten": "Heroic Tragedy",
 "base": "Timeless Jewel",
-"gia": 6.0,
+"gia": 9.0,
 "don_vi": "div",
-"dang_treo": 13907
+"dang_treo": 19834
 },
 {
 "ten": "Hiltless",
@@ -2873,9 +2873,9 @@
 {
 "ten": "Mastered Domain",
 "base": "Irradiated Tablet",
-"gia": 0.04,
+"gia": 0.05,
 "don_vi": "chaos",
-"dang_treo": 14767
+"dang_treo": 17160
 },
 {
 "ten": "Matsya",
@@ -2896,7 +2896,7 @@
 "base": "Diamond",
 "gia": 10.0,
 "don_vi": "chaos",
-"dang_treo": 24498
+"dang_treo": 28473
 },
 {
 "ten": "Meginord's Girdle",
@@ -3223,9 +3223,9 @@
 {
 "ten": "Pale Sovereign's Demand",
 "base": "Diamond",
-"gia": 39.0,
+"gia": 45.0,
 "don_vi": "div",
-"dang_treo": 19535
+"dang_treo": 19435
 },
 {
 "ten": "Pariah's Embrace",
@@ -3398,9 +3398,9 @@
 {
 "ten": "Prism of Belief",
 "base": "Diamond",
-"gia": 0.03,
+"gia": 0.05,
 "don_vi": "chaos",
-"dang_treo": 63257
+"dang_treo": 65177
 },
 {
 "ten": "Prized Pain",
@@ -3818,9 +3818,9 @@
 {
 "ten": "Season of the Hunt",
 "base": "Overseer Tablet",
-"gia": 0.82,
+"gia": 3.0,
 "don_vi": "chaos",
-"dang_treo": 3807
+"dang_treo": 2608
 },
 {
 "ten": "Seed of Cataclysm",
@@ -4387,7 +4387,7 @@
 "base": "Diamond",
 "gia": 1.0,
 "don_vi": "div",
-"dang_treo": 1389
+"dang_treo": 1385
 },
 {
 "ten": "The Anvil",
@@ -4518,9 +4518,9 @@
 {
 "ten": "The Burden of Leadership",
 "base": "Tapestry Relic",
-"gia": 0.04,
+"gia": 0.11,
 "don_vi": "chaos",
-"dang_treo": 599
+"dang_treo": 547
 },
 {
 "ten": "The Burden of Shadows",
@@ -4553,9 +4553,9 @@
 {
 "ten": "The Changing Seasons",
 "base": "Seal Relic",
-"gia": 0.12,
+"gia": 0.16,
 "don_vi": "chaos",
-"dang_treo": 168
+"dang_treo": 172
 },
 {
 "ten": "The Coming Calamity",
@@ -4595,9 +4595,9 @@
 {
 "ten": "The Desperate Alliance",
 "base": "Vase Relic",
-"gia": 3.0,
+"gia": 2.53,
 "don_vi": "div",
-"dang_treo": 937
+"dang_treo": 1034
 },
 {
 "ten": "The Devouring Diadem",
@@ -4700,9 +4700,9 @@
 {
 "ten": "The Grand Project",
 "base": "Irradiated Tablet",
-"gia": 7.25,
+"gia": 6.25,
 "don_vi": "div",
-"dang_treo": 3227
+"dang_treo": 3588
 },
 {
 "ten": "The Hallowed Monarch",
@@ -4784,9 +4784,9 @@
 {
 "ten": "The Last Flame",
 "base": "Incense Relic",
-"gia": 4000.0,
+"gia": 3740.0,
 "don_vi": "div",
-"dang_treo": 37
+"dang_treo": 29
 },
 {
 "ten": "The Last Lament",
@@ -4854,9 +4854,9 @@
 {
 "ten": "The Peacemaker's Draught",
 "base": "Amphora Relic",
-"gia": 0.04,
+"gia": 0.05,
 "don_vi": "chaos",
-"dang_treo": 852
+"dang_treo": 702
 },
 {
 "ten": "The Prisoner's Manacles",
@@ -5295,16 +5295,16 @@
 {
 "ten": "Undying Hate",
 "base": "Timeless Jewel",
-"gia": 2.0,
+"gia": 1.62,
 "don_vi": "div",
-"dang_treo": 7662
+"dang_treo": 9452
 },
 {
 "ten": "Unforeseen Consequences",
 "base": "Abyss Tablet",
-"gia": 1.54,
+"gia": 1.4,
 "don_vi": "div",
-"dang_treo": 2709
+"dang_treo": 2757
 },
 {
 "ten": "Ungil's Harmony",
@@ -5442,16 +5442,16 @@
 {
 "ten": "Visions of Paradise",
 "base": "Irradiated Tablet",
-"gia": 2.86,
+"gia": 3.44,
 "don_vi": "div",
-"dang_treo": 1755
+"dang_treo": 792
 },
 {
 "ten": "Voices",
 "base": "Sapphire",
-"gia": 737.0,
+"gia": 822.7,
 "don_vi": "div",
-"dang_treo": 77
+"dang_treo": 59
 },
 {
 "ten": "Voll's Protector",
@@ -5673,9 +5673,9 @@
 {
 "ten": "Wraeclast Besieged",
 "base": "Breach Tablet",
-"gia": 0.08,
+"gia": 0.11,
 "don_vi": "chaos",
-"dang_treo": 15796
+"dang_treo": 17395
 },
 {
 "ten": "Wulfsbane",
@@ -5756,44 +5756,45 @@
 }
 ],
 "tablet": {
+"Overseer": {
+"Normal": 51.8,
+"Magic": 1.4,
+"Rare": 0.6
+},
 "Abyss": {
-"Normal": 4.1,
-"Magic": 3.3,
+"Normal": 5.5,
+"Magic": 5.5,
 "Rare": 2.0
 },
 "Ritual": {
-"Normal": 4.1,
-"Magic": 2.0,
+"Normal": 5.5,
+"Magic": 5.5,
 "Rare": 1.0
 },
-"Irradiated": {
-"Normal": 2.0,
-"Magic": 0.8,
-"Rare": 0.4
-},
 "Delirium": {
-"Magic": 1.9,
-"Normal": 1.4,
+"Magic": 4.1,
+"Normal": 2.8,
 "Rare": 1.0
 },
 "Breach": {
-"Normal": 1.6,
-"Magic": 1.0,
+"Normal": 2.8,
+"Magic": 1.4,
+"Rare": 0.5
+},
+"Irradiated": {
+"Normal": 2.8,
+"Magic": 1.4,
 "Rare": 0.4
 },
-"Expedition": {
-"Normal": 1.4,
-"Magic": 0.4,
-"Rare": 0.0
-},
 "Temple": {
-"Normal": 0.7,
+"Normal": 1.4,
 "Magic": 0.3,
 "Rare": 0.2
 },
-"Overseer": {
-"Rare": 0.4,
-"Magic": 0.4
+"Expedition": {
+"Magic": 1.4,
+"Normal": 1.4,
+"Rare": 0.1
 }
 }
 }
